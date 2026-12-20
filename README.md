@@ -23,10 +23,14 @@ node qa.mjs
 node check-discoverability.mjs starter.html preview
 ```
 
-Use `ask ar` for the Arabic interview and [intake.example.json](intake.example.json) for its sample answers. The samples deliberately do not approve building. The gate validates data, not permission: a human or host independently confirms and controls writes. The checks do not replace a browser, an accessibility audit, or a live indexing check. See [field-test boundaries](FIELD-TEST.md).
+Use `ask ar` for the Arabic interview and [intake.example.json](intake.example.json) for its sample answers. The samples deliberately do not approve building. The gate checks required fields, reportable design choices, CTA contrast, and exact proposal values, not permission: a human or host independently confirms and controls writes. The checks do not replace a browser, an accessibility audit, or a live indexing check. See [field-test boundaries](FIELD-TEST.md).
 
 ## Design, images and discovery
 
 - [Design atlas](DESIGN-PATTERNS.md): product preview, resource download, service booking, or registration, with two section orders each.
 - [Reference notes](CRUIP-REFERENCE.md) and [image sourcing](DESIGN-SOURCES.md): borrow layout principles, verify each external asset’s rights, and keep the image relevant and available locally.
 - [SEO, AEO and GEO](DISCOVERABILITY.md): answer the visitor’s main question in visible HTML, use honest evidence and metadata, and keep preview and release separate. No ranking or citation is promised.
+
+## Try the examples
+
+[Browse the interactive demos, copy the JSON briefs, and see the actual Chromium screenshots](demos/README.md). The examples are local previews, one English LTR and one Arabic RTL.

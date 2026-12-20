@@ -34,7 +34,7 @@ Use one explicit phase per reply:
 
 ## Optional host gate
 
-Keep the agent read-only during ASK/PROPOSE. Save human answers in an intake JSON based on intake.example.json, then run `node intake-gate.mjs propose intake.json`. This returns two proposals using the approved input values without inventing claims. Before BUILD, the human or host validates the decision and runs the same command with `build`. A nonzero exit blocks editing. This script only checks data; a host must actually keep write tools disabled until independent confirmation. Do not let the model sign its own approval or change intake fields to force a pass.
+Keep the agent read-only during ASK/PROPOSE. Save human answers in an intake JSON based on intake.example.json, then run `node intake-gate.mjs propose intake.json`. This returns two proposals using the approved input values without inventing claims. Before BUILD, the human or host validates the decision and runs the same command with `build`. Both proposals retain the CTA, button treatment, section order, and asset plan. One fixed accent may be reused across different layouts. A nonzero exit blocks editing. This script only checks data; a host must actually keep write tools disabled until independent confirmation. Do not let the model sign its own approval or change intake fields to force a pass.
 
 ## English path and discovery checks
 

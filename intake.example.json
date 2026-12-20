@@ -10,9 +10,35 @@
   "assetPlan": "Original CSS illustration, no photos, no invented proof",
   "styleA": "Warm editorial page with a tall preview card",
   "styleB": "Dark navy utility page with a compact checklist",
-  "paletteA": {"surface":"#FFFAF2","accent":"#184D3C","buttonText":"#FFFFFF"},
-  "paletteB": {"surface":"#111A2E","accent":"#254883","buttonText":"#FFFFFF"},
-  "tests": ["390px RTL layout", "320px no horizontal overflow", "keyboard CTA focus and destination"],
+  "paletteA": {
+    "surface": "#FFFAF2",
+    "accent": "#184D3C",
+    "buttonText": "#FFFFFF"
+  },
+  "paletteB": {
+    "surface": "#111A2E",
+    "accent": "#254883",
+    "buttonText": "#FFFFFF"
+  },
+  "tests": [
+    "390px RTL layout",
+    "320px no horizontal overflow",
+    "keyboard CTA focus and destination"
+  ],
   "selectedDirection": null,
-  "userApprovedPreview": false
+  "userApprovedPreview": false,
+  "buttonTreatmentA": "زر ممتلئ بحواف مستديرة",
+  "buttonTreatmentB": "زر ممتلئ بحواف مربّعة تقريباً",
+  "mobileOrderA": [
+    "العرض والزر",
+    "الرسم",
+    "خطوات الخطة",
+    "الأسئلة"
+  ],
+  "mobileOrderB": [
+    "العرض والزر",
+    "قائمة الخطوات",
+    "مثال مصوّر",
+    "الأسئلة"
+  ]
 }

@@ -3,6 +3,9 @@ import { pathToFileURL } from 'node:url';
 import { isDeepStrictEqual } from 'node:util';
 
 const required=['offer','audience','trafficSource','language','goal','ctaLabel','ctaHref','assetPlan','styleA','styleB'];
+const paletteKeys=['surface','accent','buttonText'];
+const validHex=x=>typeof x==='string'&&/^#[0-9a-f]{6}$/i.test(x);
+const validOrder=x=>Array.isArray(x)&&x.length>=2&&x.every(textOk)&&new Set(x.map(v=>v.trim().toLowerCase())).size===x.length;
 const contrast=(a,b)=>{
  const f=x=>x.match(/../g).map(p=>parseInt(p,16)/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4).reduce((s,v,i)=>s+v*[.2126,.7152,.0722][i],0);
  const p=[f(a.slice(1)),f(b.slice(1))].sort((x,y)=>x-y);
@@ -22,13 +25,17 @@ export function validateIntake(d, phase='propose'){
  if(!destinationOk(d.ctaHref))errors.push('CTA must be an explicit local fragment or an HTTPS URL without credentials');
  if(!['ltr','rtl'].includes(d.direction))errors.push('direction must be ltr or rtl');
  if(!Array.isArray(d.tests)||!d.tests.length||!d.tests.every(textOk))errors.push('provide one or more requested tests');
+ for(const k of ['A','B']){
+  if(!textOk(d['buttonTreatment'+k]))errors.push('buttonTreatment'+k+' is missing or not usable');
+  if(!validOrder(d['mobileOrder'+k]))errors.push('mobileOrder'+k+' needs at least two distinct sections');
+ }
+ if(validOrder(d.mobileOrderA)&&validOrder(d.mobileOrderB)&&isDeepStrictEqual(d.mobileOrderA.map(s=>s.trim().toLowerCase()),d.mobileOrderB.map(s=>s.trim().toLowerCase())))errors.push('mobile section orders must differ');
  if(typeof d.styleA==='string'&&typeof d.styleB==='string'&&d.styleA.trim().toLowerCase()===d.styleB.trim().toLowerCase())errors.push('styles must differ');
  for(const k of ['paletteA','paletteB']){
   const p=d[k];
-  if(!p||!['surface','accent','buttonText'].every(x=>/^#[\da-f]{6}$/i.test(p[x]??''))){errors.push(k+' needs three full hex colors');continue}
+  if(!p||!paletteKeys.every(x=>validHex(p[x]))){errors.push(k+' needs three full hex colors');continue}
   if(contrast(p.accent,p.buttonText)<4.5)errors.push(k+' primary button text contrast is below 4.5:1');
  }
- if(typeof d.paletteA?.accent==='string'&&typeof d.paletteB?.accent==='string'&&d.paletteA.accent.toLowerCase()===d.paletteB.accent.toLowerCase())errors.push('accent colors must differ');
  if(phase==='build'){
    if(!['A','B'].includes(d.selectedDirection))errors.push('select A or B before building');
    if(d.userApprovedPreview!==true)errors.push('human approval for preview is required before building');
@@ -37,7 +44,7 @@ export function validateIntake(d, phase='propose'){
 }
 export function createProposals(d){
  const errors=validateIntake(d,'propose');if(errors.length)throw new Error(errors.join('; '));
- return ['A','B'].map(k=>({id:k,style:d['style'+k],colors:d['palette'+k],cta:{label:d.ctaLabel,href:d.ctaHref},direction:d.direction,tests:d.tests}));
+ return ['A','B'].map(k=>({id:k,style:d['style'+k],colors:Object.fromEntries(paletteKeys.map(x=>[x,d['palette'+k][x]])),buttonTreatment:d['buttonTreatment'+k],mobileOrder:d['mobileOrder'+k],assetPlan:d.assetPlan,cta:{label:d.ctaLabel,href:d.ctaHref},direction:d.direction,tests:d.tests}));
 }
 export const interviewQuestions={
   en:[

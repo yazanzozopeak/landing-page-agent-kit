@@ -16,7 +16,7 @@ In **both** directions: the offer and same one action appear before heavy artwor
 ### How an agent uses this
 
 1. Ask the visitor, offer, action, approved visual direction and imagery questions in the user's language. If no family clearly fits, ask which outcome matters; do not force their brief into a row.
-2. Use the selected row to propose two section orders with distinct composition, the approved CTA, different palette or button treatment if allowed, and one QA risk per option. Add one sentence on which direction better answers the visitor's question.
+2. Use the selected row to propose two section orders with distinct composition, the approved CTA, a different palette or button treatment if allowed; a required accent can stay fixed, and one QA risk per option. Add one sentence on which direction better answers the visitor's question.
 3. Record the chosen family, chosen direction and why in the handoff. For any external reference, record the source URL, a principle learned, and what was not copied. Do not install dependencies or run examples merely because a reference index links them. Each separate template and asset needs its own rights review before reuse.
 4. Build only after selection. Run the existing SEO/AEO/GEO, visual, keyboard and device checks. Also test the family-specific promise: actual route or file behavior in an authorized preview, or clearly report it as not run. Keep the preview noindex and never submit a real form to test it.
 

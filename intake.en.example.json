@@ -27,5 +27,19 @@
     "preview discovery checks"
   ],
   "selectedDirection": null,
-  "userApprovedPreview": false
+  "userApprovedPreview": false,
+  "buttonTreatmentA": "Solid accent, rounded corners",
+  "buttonTreatmentB": "Solid accent, near-square corners",
+  "mobileOrderA": [
+    "Offer and CTA",
+    "Illustration",
+    "Plan steps",
+    "Questions"
+  ],
+  "mobileOrderB": [
+    "Offer and CTA",
+    "Step checklist",
+    "Illustrated example",
+    "Questions"
+  ]
 }
