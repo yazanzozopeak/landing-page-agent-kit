@@ -27,6 +27,8 @@ Use `ask ar` for the Arabic interview and [intake.example.json](intake.example.j
 
 ## Design, images and discovery
 
+For new pages, the agent [asks about, produces and integrates a local PNG photo](PHOTO-WORKFLOW.md). Bundled SVG demos are layout examples, not proof of completing the photo workflow.
+
 - [Design atlas](DESIGN-PATTERNS.md): product preview, resource download, service booking, or registration, with two section orders each.
 - [Reference notes](CRUIP-REFERENCE.md) and [image sourcing](DESIGN-SOURCES.md): borrow layout principles, verify each external asset’s rights, and keep the image relevant and available locally.
 - [SEO, AEO and GEO](DISCOVERABILITY.md): answer the visitor’s main question in visible HTML, use honest evidence and metadata, and keep preview and release separate. No ranking or citation is promised.

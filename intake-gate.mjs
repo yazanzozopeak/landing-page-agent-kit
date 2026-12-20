@@ -53,14 +53,14 @@ export const interviewQuestions={
    'What is the one action, the exact button label, and its destination?',
    'Do you want a light or dark page, and which colors should we use or avoid?',
    'Which visual style or reference should guide the layout without copying it?',
-   'Which actual images, product screenshots, claims, or source links may we use?',
+   'What should the main photo show? Do you want an openly licensed real photo or a photorealistic generated image, and what must we avoid?',
    'Which page language, market and direction should we use?',
    'Which device, keyboard, CTA, search intent and performance checks matter for delivery?'
   ],
   ar:[
    'مين الجمهور ومن وين الزوار رح يوصلوا؟','شو العرض وشو الفائدة الفعلية؟',
    'شو الإجراء المطلوب ونص الزر ووين بيروح؟','بتفضّل فاتح أو غامق؟ شو الألوان المطلوبة أو الممنوعة؟',
-   'شو الستايل أو المرجع البصري؟','شو الصور والإثباتات والمصادر اللي مسموح نستخدمها؟',
+   'شو الستايل أو المرجع البصري؟','شو بدك الصورة الرئيسية تفرجي؟ منستخدم صورة حقيقية برخصة مفتوحة أو منولّد صورة واقعية؟ وشو لازم نتجنّب؟',
    'شو لغة الصفحة والسوق؟ لازم تكون من اليمين لليسار؟','شو لازم نفحص: الأجهزة، الكيبورد، الزر، نية البحث أو السرعة؟'
   ]
 };

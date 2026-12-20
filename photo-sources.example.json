@@ -1,0 +1,14 @@
+{
+  "photos": [
+    {
+      "file": "assets/hero.png",
+      "kind": "licensed-photo",
+      "creator": "Replace with the credited photographer",
+      "sourceUrl": "https://example.org/replace-with-the-individual-file-page",
+      "licenseUrl": "https://example.org/replace-with-real-license",
+      "license": "Replace with the verified license and version",
+      "changes": "Replace with exact crop, resize and PNG export changes",
+      "checkedOn": "YYYY-MM-DD"
+    }
+  ]
+}

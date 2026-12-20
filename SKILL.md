@@ -21,6 +21,8 @@ Confirm with a one-line contract: audience, outcome, destination, palette, visua
 
 ## 2 · Source design without copying
 
+Follow [PHOTO-WORKFLOW.md](PHOTO-WORKFLOW.md). Ask about the image subject and the licensed-photo or photorealistic generation route before building. After approval, the agent obtains or generates the image, optimizes and exports local PNG, documents provenance, integrates it, and verifies browser rendering. An SVG alone is not acceptance.
+
 Read [DESIGN-SOURCES.md](DESIGN-SOURCES.md) and [DESIGN-PATTERNS.md](DESIGN-PATTERNS.md). Use the visitor action to choose a family, then propose the two different section sequences before choosing a preview layout. Use up to two references: write down a principle from each (hierarchy, spacing, form errors), then create original copy, layout, and styling. For every media file record source URL, creator, license/version, allowed use, attribution, edits, and retrieval date. If rights are unclear, don't use it. Choose local assets and size them; never hotlink by default. Section order should serve the offer, not a template quota.
 
 ## 3 · Build the smallest page that earns the click
@@ -39,7 +41,7 @@ Run `node qa.mjs` for the bundled no-backend example. For real browser checks, u
 
 Before implementation, agree on page language, market, one search intent, the first question the visitor wants answered, evidence for claims, and the exact release URL if available. Use DISCOVERABILITY.md for separate SEO, AEO, and GEO checks; build the relevant pieces into the actual page, not only a handoff checklist.
 
-Every page must include at least one real, relevant image or original illustration in an HTML image element (not a blank or decorative background alone), with recorded source/rights, dimensions, and appropriate alt text. Keep first-view images eager, not lazy; lazy-load below-fold images as appropriate. Use WebP/AVIF for optimized photography when suitable and SVG for original vector artwork. Keep crucial facts in real HTML, not baked solely into an image.
+Every page must include at least one real, relevant image or original illustration in an HTML image element (not a blank or decorative background alone), with recorded source/rights, dimensions, and appropriate alt text. Keep first-view images eager, not lazy; lazy-load below-fold images as appropriate. Deliver at least one of the requested local PNG photos and pass the photo check; add WebP/AVIF derivatives only if useful and approved, and use SVG only for supplemental vector artwork. Keep crucial facts in real HTML, not baked solely into an image.
 
 Keep preview and launch separate: preview stays noindex; only after explicit launch authorization, verify final HTTPS URL, intended indexing, self-canonical and metadata, and eligibility for search inspection. Do not simulate indexing, add misleading schema or promise AI citations. A requirement for images is not permission to copy a competitor's visual or fetch personal assets.
 
