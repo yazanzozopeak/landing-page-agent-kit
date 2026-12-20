@@ -21,7 +21,7 @@ Confirm with a one-line contract: audience, outcome, destination, palette, visua
 
 ## 2 · Source design without copying
 
-Read DESIGN-SOURCES.md. Use up to two references: write down a principle from each (hierarchy, spacing, form errors), then create original copy, layout, and styling. For every media file record source URL, creator, license/version, allowed use, attribution, edits, and retrieval date. If rights are unclear, don't use it. Choose local assets and size them; never hotlink by default. Section order should serve the offer, not a template quota.
+Read [DESIGN-SOURCES.md](DESIGN-SOURCES.md) and [DESIGN-PATTERNS.md](DESIGN-PATTERNS.md). Use the visitor action to choose a family, then propose the two different section sequences before choosing a preview layout. Use up to two references: write down a principle from each (hierarchy, spacing, form errors), then create original copy, layout, and styling. For every media file record source URL, creator, license/version, allowed use, attribution, edits, and retrieval date. If rights are unclear, don't use it. Choose local assets and size them; never hotlink by default. Section order should serve the offer, not a template quota.
 
 ## 3 · Build the smallest page that earns the click
 
@@ -33,7 +33,7 @@ No analytics, cookies, remote form posts, or deployment unless independently app
 
 ## 4 · Verify, correct, hand over
 
-Run `node qa.mjs` for the bundled no-backend example. For real browser checks, use the authorized preview: 320/390/1280 widths, and actual Arabic RTL if applicable; check no horizontal overflow, visible primary action, readable text, and keyboard navigation and focus. Inspect WCAG 2.2 criteria relevant to the page and check contrast; no conformance claim from a short checklist. Check screenshots at each target viewport; validate link destinations, real success/error states only in isolated fixtures, and no unexpected network/console errors. Record exact observations in EVIDENCE.md. If available, measure three cold mobile lab runs and report median LCP/CLS and the test setup; don't report field INP from lab data. Failed or unrun required checks mean "preview, not ready for release", not a fake pass.
+Run `node qa.mjs` for the bundled no-backend example. For real browser checks, use the authorized preview: 320/390/1280 widths, and actual Arabic RTL if applicable; check no horizontal overflow, visible primary action, readable text, and keyboard navigation and focus. Inspect WCAG 2.2 criteria relevant to the page and check contrast; no conformance claim from a short checklist. Check screenshots at each target viewport; validate link destinations, real success/error states only in isolated fixtures, and no unexpected network/console errors. Record the chosen family/direction and exact observations in EVIDENCE.md. Test any family-specific action locally where possible; otherwise mark it not run. If available, measure three cold mobile lab runs and report median LCP/CLS and the test setup; don't report field INP from lab data. Failed or unrun required checks mean "preview, not ready for release", not a fake pass.
 
 ## 5 · Discovery and images are required
 

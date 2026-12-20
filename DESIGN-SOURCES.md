@@ -15,3 +15,7 @@
 **Starter provenance:** original `session-hero.svg` (timer and checklist) and `session-steps.svg` (timeline) authored for this demo, plus synthetic copy; no imported assets, fonts, icons, logo, reviews, or customer data. For those two assets: source is this kit, author is this project, no third-party attribution applies, and no third-party content was used. No repo-wide open-source license has been selected. No paid references are required.
 
 A concrete reference breakdown is in [Cruip pattern transfer](CRUIP-REFERENCE.md). Only broad design ideas were applied; no upstream asset or implementation is included.
+
+## Browse by intent, not framework
+
+Start in the [design atlas](DESIGN-PATTERNS.md). Its two references play different roles: Nordic's index helps organize where to look, while Cruip shows a concrete hierarchy and section rhythm. Do not treat entries in a directory as a license. Prefer static, local previews with original artwork, and verify rights independently for any file you actually reuse.

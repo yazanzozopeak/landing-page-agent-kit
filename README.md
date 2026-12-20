@@ -1,33 +1,32 @@
 # Landing Page Agent Kit
 
-[العربية](#العربية)
+[العربية](README.ar.md)
 
-A practical, agent-readable workflow for one landing page, one audience, and one action. Not a branding kit or deployment tool.
+Build **one landing page for one audience and one action**. This kit gives a coding agent an interview, a design atlas, an original static starter, and checks to run before handoff. It does not build a brand, deploy a website, or collect leads.
 
-1. Give your coding agent [AGENTS.md](AGENTS.md) and [SKILL.md](SKILL.md).
-2. It should interview you before building and recommend one of two visual options.
-3. Inspect [starter.html](starter.html) in a browser, read [design and media sources](DESIGN-SOURCES.md), and use [the evidence checklist](EVIDENCE.md).
-4. Run `node qa.mjs`. These are static checks, not proof that browser, print, keyboard, or accessibility tests passed.
+## Quick start
 
-Starter uses a local anchor, no analytics, no login, and no lead form. Do not deploy without an explicit release decision.
+1. Give the agent [AGENTS.md](AGENTS.md) and [SKILL.md](SKILL.md). State the offer, target audience, and desired action; the agent asks only for missing details.
+2. Ask for two layouts from the [design atlas](DESIGN-PATTERNS.md), then approve one. Agree on the exact button label and destination before building.
+3. Open [starter.html](starter.html) locally as a reference. Keep the two bundled SVGs beside it. The demo is English, runs without dependencies, and sends nothing.
+4. Test the actual output in a browser, including keyboard and the supported languages. Use [the handoff checklist](EVIDENCE.md) to distinguish pass, fail, and not run.
 
-## العربية
+## Local checks
 
-ريبو خاص بمهمة واحدة: خلي الإيجنت يسألك عن العرض والجمهور، اللون والستايل، نص الزر ووجهته، وموبايل/عربي/اختبارات التسليم **قبل** ما يبني الصفحة. بعد جوابك بيعطيك اتجاهين وبيوصي بواحد، وبعد موافقتك بينفّذ ويصلّح الأخطاء ويرجع يفحص.
+With Node.js 20 or later, from the repository root:
 
-- [تعليمات الإيجنت](AGENTS.md) و[خطوات المهارة](SKILL.md)
-- [مراجع التصميم والصور المرخّصة](DESIGN-SOURCES.md)
-- [مثال الصفحة](starter.html): نزّله وافتحه محلياً؛ ما في تسجيل أو إرسال بيانات.
-- [سجل فحوص التسليم](EVIDENCE.md): ينفصل المنفّذ عن الفحص اللي ما انعمل.
+```sh
+node intake-gate.mjs ask en
+node intake-gate.mjs propose intake.en.example.json
+node --test intake-gate.test.mjs
+node qa.mjs
+node check-discoverability.mjs starter.html preview
+```
 
-## Guided QA for weaker models
+Use `ask ar` for the Arabic interview and [intake.example.json](intake.example.json) for its sample answers. The samples deliberately do not approve building. The gate validates data, not permission: a human or host independently confirms and controls writes. The checks do not replace a browser, an accessibility audit, or a live indexing check. See [field-test boundaries](FIELD-TEST.md).
 
-Run `node intake-gate.mjs propose intake.example.json` for two input-backed design directions. Run `node --test intake-gate.test.mjs` for the validator tests. The `build` mode refuses incomplete records and unapproved design choices; the host, not the model, controls whether write tools are enabled. The example is intentionally unapproved. [Field test](FIELD-TEST.md) records what the local model actually did.
+## Design, images and discovery
 
-## SEO, AEO and GEO
-
-Read [the discoverability and image checks](DISCOVERABILITY.md). The starter is an English preview with two local illustrations. For an Arabic build, set language and direction properly and rewrite copy and alt text in Arabic; do not just flip layout. Run `node check-discoverability.mjs starter.html preview` before handoff. For a model-independent interview, run `node intake-gate.mjs ask en` (or `ask ar`).
-
-Use [the English sample intake](intake.en.example.json) or [the Arabic sample intake](intake.example.json) to see the required answers. Both are synthetic and intentionally unapproved.
-
-See [how the starter adapts three Cruip principles without copying code or media](CRUIP-REFERENCE.md).
+- [Design atlas](DESIGN-PATTERNS.md): product preview, resource download, service booking, or registration, with two section orders each.
+- [Reference notes](CRUIP-REFERENCE.md) and [image sourcing](DESIGN-SOURCES.md): borrow layout principles, verify each external asset’s rights, and keep the image relevant and available locally.
+- [SEO, AEO and GEO](DISCOVERABILITY.md): answer the visitor’s main question in visible HTML, use honest evidence and metadata, and keep preview and release separate. No ranking or citation is promised.
