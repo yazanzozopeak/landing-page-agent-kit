@@ -19,3 +19,7 @@ Starter uses a local anchor, no analytics, no login, and no lead form. Do not de
 - [مراجع التصميم والصور المرخّصة](DESIGN-SOURCES.md)
 - [مثال الصفحة](starter.html): نزّله وافتحه محلياً؛ ما في تسجيل أو إرسال بيانات.
 - [سجل فحوص التسليم](EVIDENCE.md): ينفصل المنفّذ عن الفحص اللي ما انعمل.
+
+## Guided QA for weaker models
+
+Run `node intake-gate.mjs propose intake.example.json` for two input-backed design directions. Run `node --test intake-gate.test.mjs` for the validator tests. The `build` mode refuses incomplete records and unapproved design choices; the host, not the model, controls whether write tools are enabled. The example is intentionally unapproved. [Field test](FIELD-TEST.md) records what the local model actually did.

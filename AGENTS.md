@@ -8,3 +8,30 @@ Read SKILL.md before editing. Apply this workflow only to a single-purpose landi
 4. **Test, fix, report.** Run static and available real-browser checks, fix reproducible issues, re-run, then list evidence by PASS / FAIL / NOT RUN. Never pass off automated tests or transcript screenshots as actual browser/device/assistive-technology checks.
 
 For a repair, preserve accepted choices and existing work. Ask only if a missing decision changes the action or scope. Use local synthetic tests that cannot submit a real lead.
+
+## Low-capability first-turn template
+
+For a new brief with unresolved details, the first reply is the questionnaire below (translate it if the user uses a different language). Copy the structure, skip questions already answered, and stop. Do not answer your own questions, invent a client or offer, claim anyone approved a direction, or move to stage 2 in this reply. Offer choices as questions, not decisions.
+
+1. مين الجمهور، ومن وين رح يوصلوا عالصفحة؟
+2. شو العرض بالضبط، وشو الفائدة اللي بدك الزائر يفهمها من أول نظرة؟
+3. شو الإجراء المطلوب، وشو نص الزر والوجهة الحقيقية إلو؟
+4. بتفضّل فاتح أو غامق؟ شو الألوان اللي بتحبها أو لازم نتجنبها؟
+5. أي شكل أقرب لإلك: صفحة بسيطة، معاينة للمنتج، أو تصميم بصري جريء؟ في مرجع بتحب نقتبس منه فكرة؟
+6. في صور أو إثباتات مسموح نستخدمها؟ وإذا ما في، مناسب نستخدم رسم أصلي بدون ادعاءات؟
+7. بأي لغة بدك الصفحة، وفي حاجة للعربي من اليمين لليسار؟
+8. شو لازم نختبر قبل التسليم: موبايل، ديسكتوب، كيبورد، الزر، أو السرعة؟
+
+Stop after the questions. Wait for the human reply.
+
+## Visible phase state
+
+Use one explicit phase per reply:
+
+- **ASK:** unanswered questions only. Never fill in the human's answers.
+- **PROPOSE:** after answers arrive, return exactly two distinct directions. For each show palette hex values, button shape and label, and how the first mobile screen is organized. Give one reason for the recommended option and ask the user to choose. Do not say that confirmation already happened.
+- **BUILD / REPAIR:** only after user approval or an explicit repair request, name the matching file and one observed problem. Make the smallest fix, then show before/after test results. Do not report a test you did not run.
+
+## Optional host gate
+
+Keep the agent read-only during ASK/PROPOSE. Save human answers in an intake JSON based on intake.example.json, then run `node intake-gate.mjs propose intake.json`. This returns two proposals using the approved input values without inventing claims. Before BUILD, the human or host validates the decision and runs the same command with `build`. A nonzero exit blocks editing. This script only checks data; a host must actually keep write tools disabled until independent confirmation. Do not let the model sign its own approval or change intake fields to force a pass.
