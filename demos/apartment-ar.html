@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>عاين الشقة قبل ما توقّع</title>
+<meta name="description" content="رايح تعاين شقة للإيجار؟ افتح القائمة وسجّل شو فحصت خلال الزيارة، من الضو والتهوية لحدّ ضغط المي.">
+<meta property="og:title" content="عاين الشقة قبل ما توقّع">
+<meta property="og:description" content="رايح تعاين شقة للإيجار؟ افتح القائمة وسجّل شو فحصت خلال الزيارة، من الضو والتهوية لحدّ ضغط المي.">
+<style>:root{--bg:#F7F1E3;--ink:#1C332C;--sub:#415A4C;--panel:#FFF9ED;--line:#BFCDB8;--accent:#205742;--button:#FFFDF4;--focus:#774914;--scheme:light}*{box-sizing:border-box}html{color-scheme:var(--scheme)}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}main,.top,footer{max-inline-size:70rem;margin-inline:auto;padding-inline:clamp(18px,4vw,56px)}.top{display:flex;justify-content:space-between;gap:12px;align-items:center;min-block-size:63px;border-block-end:1px solid var(--line);font-size:.8rem;font-weight:750;letter-spacing:.08em}.tag,.num{color:var(--accent);font-variant-numeric:tabular-nums}.hero{display:grid;gap:24px;padding-block:clamp(30px,5vw,66px);align-items:center}h1,h2,p{margin-block-start:0}h1{font-size:clamp(2.55rem,6vw,5.35rem);line-height:1.04;letter-spacing:-.048em;margin-block-end:16px}html[dir=rtl] h1{letter-spacing:normal;line-height:1.16}h2{font-size:clamp(1.6rem,4vw,2.7rem);line-height:1.2;margin-block-end:.3em}.lead{font-size:clamp(1rem,2.3vw,1.25rem);max-inline-size:33em;color:var(--sub);margin-block-end:18px}.cta{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;background:var(--accent);color:var(--button);min-block-size:48px;padding:9px 19px;border-radius:12px;font-weight:800}.cta:hover{filter:brightness(1.13)}:focus-visible{outline:3px solid var(--focus);outline-offset:4px}.art{inline-size:100%;block-size:auto;display:block;border-radius:18px;border:1px solid var(--line)}.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:clamp(16px,4vw,36px);scroll-margin-block-start:10px}.items{margin:14px 0 0;padding:0;list-style:none}.items li+li{border-block-start:1px solid var(--line)}label{display:flex;align-items:center;gap:12px;min-block-size:49px;cursor:pointer}input{inline-size:21px;block-size:21px;flex:none;accent-color:var(--accent)}.items input:checked+span{font-weight:bold}.status{display:block;margin:0;color:var(--sub)}.notes{margin-block:26px;color:var(--sub);max-inline-size:64ch}footer{padding-block:18px 30px;color:var(--sub);font-size:.9rem}@media(min-width:760px){.hero{grid-template-columns:1.14fr .86fr;gap:clamp(32px,6vw,95px)}}</style>
+<body>
+<header class="top"><span class="tag">دليل المعاينة / ٠٢</span><span>نسخة بلا تسجيل</span></header>
+<main>
+<section class="hero">
+<div><h1>عاين الشقة قبل ما توقّع</h1>
+<p class="lead" data-direct-answer>رايح تعاين شقة للإيجار؟ افتح القائمة وسجّل شو فحصت خلال الزيارة، من الضو والتهوية لحدّ ضغط المي.</p>
+<a class="cta" href="#inspection-list">افتح قائمة المعاينة</a></div>
+<img class="art" src="apartment-ar.svg" alt="رسم تخطيطي لشقة صغيرة مع نقاط ملوّنة تشير للمطبخ والغرفة والشبّاك" width="640" height="430">
+</section>
+<section class="panel" id="inspection-list" tabindex="-1" aria-labelledby="check-title">
+<h2 id="check-title">قائمة المعاينة السريعة</h2>
+<output class="status" aria-live="polite">٠ من ٥</output>
+<ul class="items"><li><label><input type="checkbox" autocomplete="off"><span>جرّب ضغط المي وشوف إذا في تسريب ظاهر</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>افتح الشبابيك وتأكد إن الأبواب بتسكر</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>شوف الضو الطبيعي والتهوية</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>انتبه لآثار الرطوبة الظاهرة</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>اسمع مستوى الضجيج بالغرف</span></label></li></ul>
+</section>
+<p class="notes">القائمة للتذكير فقط، وما بتغني عن فحص مختص. العلامات بتنمسح بعد إعادة تحميل الصفحة وما بينرسل شي.</p>
+</main>
+<footer>دليل معاينة الشقة · مثال محلي أصلي</footer>
+<script>
+const boxes=[...document.querySelectorAll('input[type=checkbox]')];
+const status=document.querySelector('output');
+function update(){
+  const n=boxes.filter(x=>x.checked).length;
+  status.textContent=document.documentElement.lang==='ar'
+    ? n.toLocaleString('ar-EG')+' من ٥'
+    : n+' of 5 checked';
+}
+window.addEventListener('pageshow',()=>{for(const x of boxes)x.checked=false;update();});
+for(const x of boxes)x.addEventListener('change',update);
+</script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+{
+  "offer": "عاين الشقة قبل ما توقّع",
+  "audience": "مستأجر عربي عم يعاين شقة",
+  "trafficSource": "رابط توصية",
+  "language": "ar",
+  "direction": "rtl",
+  "goal": "فتح قائمة محلية",
+  "ctaLabel": "افتح قائمة المعاينة",
+  "ctaHref": "#inspection-list",
+  "assetPlan": "Original local apartment-ar.svg; no imported imagery.",
+  "styleA": "Illustration before checklist",
+  "styleB": "Checklist before illustration",
+  "paletteA": {
+    "surface": "#F7F1E3",
+    "accent": "#205742",
+    "buttonText": "#FFFDF4"
+  },
+  "paletteB": {
+    "surface": "#FFF9ED",
+    "accent": "#205742",
+    "buttonText": "#FFFDF4"
+  },
+  "buttonTreatmentA": "Solid rounded button",
+  "buttonTreatmentB": "Solid compact button",
+  "mobileOrderA": [
+    "العرض والزر",
+    "مخطط الشقة",
+    "قائمة المعاينة",
+    "حدود الدليل"
+  ],
+  "mobileOrderB": [
+    "العرض والزر",
+    "قائمة المعاينة",
+    "مخطط الشقة",
+    "حدود الدليل"
+  ],
+  "tests": [
+    "CTA visible and keyboard-operable at 390x844",
+    "Five checkboxes, live count and reload reset",
+    "No outgoing requests",
+    "First checkbox follows page direction"
+  ],
+  "selectedDirection": "A",
+  "userApprovedPreview": false
+}

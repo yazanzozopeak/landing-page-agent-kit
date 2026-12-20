@@ -1,0 +1,45 @@
+{
+  "offer": "Pack for a night under the stars",
+  "audience": "English-speaking first-time stargazers",
+  "trafficSource": "Community referral link",
+  "language": "en",
+  "direction": "ltr",
+  "goal": "Open one offline checklist",
+  "ctaLabel": "Open 5-Step Pack List",
+  "ctaHref": "#pack-list",
+  "assetPlan": "Original local dark-sky.svg; no imported imagery.",
+  "styleA": "Illustration before checklist",
+  "styleB": "Checklist before illustration",
+  "paletteA": {
+    "surface": "#140F19",
+    "accent": "#FF806C",
+    "buttonText": "#241019"
+  },
+  "paletteB": {
+    "surface": "#251B27",
+    "accent": "#FF806C",
+    "buttonText": "#241019"
+  },
+  "buttonTreatmentA": "Solid rounded button",
+  "buttonTreatmentB": "Solid compact button",
+  "mobileOrderA": [
+    "Offer and CTA",
+    "Telescope reticle illustration",
+    "Pack list",
+    "Usage notes"
+  ],
+  "mobileOrderB": [
+    "Offer and CTA",
+    "Pack list",
+    "Telescope reticle illustration",
+    "Usage notes"
+  ],
+  "tests": [
+    "CTA visible and keyboard-operable at 390x844",
+    "Five checkboxes, live count and reload reset",
+    "No outgoing requests",
+    "First checkbox follows page direction"
+  ],
+  "selectedDirection": "A",
+  "userApprovedPreview": false
+}

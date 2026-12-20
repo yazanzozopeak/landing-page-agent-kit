@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pack for a night under the stars</title>
+<meta name="description" content="Heading out to look at the night sky? Use this five-item packing checklist offline before you leave.">
+<meta property="og:title" content="Pack for a night under the stars">
+<meta property="og:description" content="Heading out to look at the night sky? Use this five-item packing checklist offline before you leave.">
+<style>:root{--bg:#140F19;--ink:#FFEEE1;--sub:#DEC1BA;--panel:#251B27;--line:#533B4B;--accent:#FF806C;--button:#241019;--focus:#FFD583;--scheme:dark}*{box-sizing:border-box}html{color-scheme:var(--scheme)}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}main,.top,footer{max-inline-size:70rem;margin-inline:auto;padding-inline:clamp(18px,4vw,56px)}.top{display:flex;justify-content:space-between;gap:12px;align-items:center;min-block-size:63px;border-block-end:1px solid var(--line);font-size:.8rem;font-weight:750;letter-spacing:.08em}.tag,.num{color:var(--accent);font-variant-numeric:tabular-nums}.hero{display:grid;gap:24px;padding-block:clamp(30px,5vw,66px);align-items:center}h1,h2,p{margin-block-start:0}h1{font-size:clamp(2.55rem,6vw,5.35rem);line-height:1.04;letter-spacing:-.048em;margin-block-end:16px}html[dir=rtl] h1{letter-spacing:normal;line-height:1.16}h2{font-size:clamp(1.6rem,4vw,2.7rem);line-height:1.2;margin-block-end:.3em}.lead{font-size:clamp(1rem,2.3vw,1.25rem);max-inline-size:33em;color:var(--sub);margin-block-end:18px}.cta{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;background:var(--accent);color:var(--button);min-block-size:48px;padding:9px 19px;border-radius:12px;font-weight:800}.cta:hover{filter:brightness(1.13)}:focus-visible{outline:3px solid var(--focus);outline-offset:4px}.art{inline-size:100%;block-size:auto;display:block;border-radius:18px;border:1px solid var(--line)}.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:clamp(16px,4vw,36px);scroll-margin-block-start:10px}.items{margin:14px 0 0;padding:0;list-style:none}.items li+li{border-block-start:1px solid var(--line)}label{display:flex;align-items:center;gap:12px;min-block-size:49px;cursor:pointer}input{inline-size:21px;block-size:21px;flex:none;accent-color:var(--accent)}.items input:checked+span{font-weight:bold}.status{display:block;margin:0;color:var(--sub)}.notes{margin-block:26px;color:var(--sub);max-inline-size:64ch}footer{padding-block:18px 30px;color:var(--sub);font-size:.9rem}@media(min-width:760px){.hero{grid-template-columns:1.14fr .86fr;gap:clamp(32px,6vw,95px)}}</style>
+<body>
+<header class="top"><span class="tag">FIELD SHEET / 01</span><span>OFFLINE EDITION</span></header>
+<main>
+<section class="hero">
+<div><h1>Pack for a night under the stars</h1>
+<p class="lead" data-direct-answer>Heading out to look at the night sky? Use this five-item packing checklist offline before you leave.</p>
+<a class="cta" href="#pack-list">Open 5-Step Pack List</a></div>
+<img class="art" src="dark-sky.svg" alt="An illustrated star field with a coral telescope reticle over a dark ridge" width="640" height="430">
+</section>
+<section class="panel" id="pack-list" tabindex="-1" aria-labelledby="check-title">
+<h2 id="check-title">The 5-step pack list</h2>
+<output class="status" aria-live="polite">0 of 5 checked</output>
+<ul class="items"><li><label><input type="checkbox" autocomplete="off"><span>Charge your flashlight and phone</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Download an offline map</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Pack a warm layer</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Bring water</span></label></li><li><label><input type="checkbox" autocomplete="off"><span>Tell someone where you are headed</span></label></li></ul>
+</section>
+<p class="notes">This sample does not forecast skies or show a real sky map. Checklist marks reset when you reload, and nothing is transmitted.</p>
+</main>
+<footer>DARK SKY FIELD SHEET · ORIGINAL LOCAL DEMO</footer>
+<script>
+const boxes=[...document.querySelectorAll('input[type=checkbox]')];
+const status=document.querySelector('output');
+function update(){
+  const n=boxes.filter(x=>x.checked).length;
+  status.textContent=document.documentElement.lang==='ar'
+    ? n.toLocaleString('ar-EG')+' من ٥'
+    : n+' of 5 checked';
+}
+window.addEventListener('pageshow',()=>{for(const x of boxes)x.checked=false;update();});
+for(const x of boxes)x.addEventListener('change',update);
+</script>
+</body>
+</html>

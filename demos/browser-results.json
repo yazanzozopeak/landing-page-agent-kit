@@ -1,0 +1,119 @@
+{
+  "chromium": "158.0.8127.0",
+  "tests": [
+    {
+      "demo": "dark-sky",
+      "viewport": [
+        320,
+        640
+      ],
+      "direction": "ltr",
+      "lang": "en",
+      "overflow": false,
+      "ctaBottom": 379.046875,
+      "targetHeight": 48,
+      "checkboxDistanceFromRight": 225,
+      "checkboxDistanceFromLeft": 4,
+      "image": 640,
+      "keyboard": true,
+      "reset": true,
+      "externalRequests": 0,
+      "errors": 0
+    },
+    {
+      "demo": "dark-sky",
+      "viewport": [
+        390,
+        844
+      ],
+      "direction": "ltr",
+      "lang": "en",
+      "overflow": false,
+      "ctaBottom": 336.625,
+      "targetHeight": 48,
+      "checkboxDistanceFromRight": 295,
+      "checkboxDistanceFromLeft": 4,
+      "image": 640,
+      "keyboard": true,
+      "reset": true,
+      "externalRequests": 0,
+      "errors": 0
+    },
+    {
+      "demo": "dark-sky",
+      "viewport": [
+        1280,
+        900
+      ],
+      "direction": "ltr",
+      "lang": "en",
+      "overflow": false,
+      "ctaBottom": 512.578125,
+      "targetHeight": 48,
+      "checkboxDistanceFromRight": 919,
+      "checkboxDistanceFromLeft": 4,
+      "image": 640,
+      "keyboard": true,
+      "reset": true,
+      "externalRequests": 0,
+      "errors": 0
+    },
+    {
+      "demo": "apartment-ar",
+      "viewport": [
+        320,
+        640
+      ],
+      "direction": "rtl",
+      "lang": "ar",
+      "overflow": false,
+      "ctaBottom": 346.40625,
+      "targetHeight": 48,
+      "checkboxDistanceFromRight": 3,
+      "checkboxDistanceFromLeft": 226,
+      "image": 640,
+      "keyboard": true,
+      "reset": true,
+      "externalRequests": 0,
+      "errors": 0
+    },
+    {
+      "demo": "apartment-ar",
+      "viewport": [
+        390,
+        844
+      ],
+      "direction": "rtl",
+      "lang": "ar",
+      "overflow": false,
+      "ctaBottom": 320.8125,
+      "targetHeight": 48,
+      "checkboxDistanceFromRight": 3,
+      "checkboxDistanceFromLeft": 296,
+      "image": 640,
+      "keyboard": true,
+      "reset": true,
+      "externalRequests": 0,
+      "errors": 0
+    },
+    {
+      "demo": "apartment-ar",
+      "viewport": [
+        1280,
+        900
+      ],
+      "direction": "rtl",
+      "lang": "ar",
+      "overflow": false,
+      "ctaBottom": 451.15625,
+      "targetHeight": 48,
+      "checkboxDistanceFromRight": 3,
+      "checkboxDistanceFromLeft": 920,
+      "image": 640,
+      "keyboard": true,
+      "reset": true,
+      "externalRequests": 0,
+      "errors": 0
+    }
+  ]
+}
