@@ -35,3 +35,20 @@ Use one explicit phase per reply:
 ## Optional host gate
 
 Keep the agent read-only during ASK/PROPOSE. Save human answers in an intake JSON based on intake.example.json, then run `node intake-gate.mjs propose intake.json`. This returns two proposals using the approved input values without inventing claims. Before BUILD, the human or host validates the decision and runs the same command with `build`. A nonzero exit blocks editing. This script only checks data; a host must actually keep write tools disabled until independent confirmation. Do not let the model sign its own approval or change intake fields to force a pass.
+
+## English path and discovery checks
+
+Ask for the page language and market; support English (LTR) and Arabic (RTL). Answer in the user's requested language or the language of their brief; if ambiguous, ask. The page language can differ from the conversation. Never translate an approved CTA or alter its destination without permission. For a new English brief, present these questions and wait:
+
+1. Who is the audience, and where will they arrive from?
+2. What are you offering and what is the measurable or verifiable benefit?
+3. What is the single action, exact button label, and destination?
+4. Light or dark? Which colors do you want or want to avoid?
+5. Which style or reference should guide the layout, without copying it?
+6. Which actual images, product screenshots, and claims may we use?
+7. Which page language, market and direction should we use?
+8. Which devices, keyboard paths, CTA and performance checks must pass?
+
+Read DISCOVERABILITY.md before coding. Include at least one actual local visual (original or verified reusable), its attribution/provenance, and a discovery report. Use the structured proposal from the intake gate if the model repeats, adds facts, or changes an approved field. Never infer an approval, remote result, or crawl/indexing success.
+
+For low-capability agents, render the interview deterministically with `node intake-gate.mjs ask en` or `ask ar`. Verify structured proposals with `node intake-gate.mjs check-proposal intake.json candidate.json`; on any parse failure or mismatch, discard the model draft and render `propose` from approved intake data. The validator is not authorization and does not edit files.

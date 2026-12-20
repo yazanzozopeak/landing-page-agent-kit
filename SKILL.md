@@ -34,3 +34,11 @@ No analytics, cookies, remote form posts, or deployment unless independently app
 ## 4 · Verify, correct, hand over
 
 Run `node qa.mjs` for the bundled no-backend example. For real browser checks, use the authorized preview: 320/390/1280 widths, and actual Arabic RTL if applicable; check no horizontal overflow, visible primary action, readable text, and keyboard navigation and focus. Inspect WCAG 2.2 criteria relevant to the page and check contrast; no conformance claim from a short checklist. Check screenshots at each target viewport; validate link destinations, real success/error states only in isolated fixtures, and no unexpected network/console errors. Record exact observations in EVIDENCE.md. If available, measure three cold mobile lab runs and report median LCP/CLS and the test setup; don't report field INP from lab data. Failed or unrun required checks mean "preview, not ready for release", not a fake pass.
+
+## 5 · Discovery and images are required
+
+Before implementation, agree on page language, market, one search intent, the first question the visitor wants answered, evidence for claims, and the exact release URL if available. Use DISCOVERABILITY.md for separate SEO, AEO, and GEO checks; build the relevant pieces into the actual page, not only a handoff checklist.
+
+Every page must include at least one real, relevant image or original illustration in an HTML image element (not a blank or decorative background alone), with recorded source/rights, dimensions, and appropriate alt text. Keep first-view images eager, not lazy; lazy-load below-fold images as appropriate. Use WebP/AVIF for optimized photography when suitable and SVG for original vector artwork. Keep crucial facts in real HTML, not baked solely into an image.
+
+Keep preview and launch separate: preview stays noindex; only after explicit launch authorization, verify final HTTPS URL, intended indexing, self-canonical and metadata, and eligibility for search inspection. Do not simulate indexing, add misleading schema or promise AI citations. A requirement for images is not permission to copy a competitor's visual or fetch personal assets.

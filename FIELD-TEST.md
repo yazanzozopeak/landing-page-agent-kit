@@ -8,3 +8,10 @@
 - **Static checks:** starter 14/14; input gate 8/8. **Chromium 158:** four scenarios (320, 390, 1280 LTR plus 390 RTL layout with English demo copy). No horizontal overflow, 48 CSS px primary action, visible focus, Enter reached the correct target, no page errors or HTTP requests.
 - **NOT RUN:** Arabic localization review on the full starter, screen-reader verification, Lighthouse or field performance, and a real lead flow (there is no form). Do not label the pack as a fully autonomous production website builder.
 - **Neon:** recommended strict write-stage separation and proposals grounded solely in user-confirmed answers. The host still needs to enforce tool permissions; the optional gate is not a sandbox.
+
+## Follow-up: English, images and discoverability
+- **Focused English interview:** local OpenCode/Qwen returned the eight English questions verbatim and stopped. Arabic remains available. The CLI now provides both questionnaires deterministically instead of relying on the model.
+- **Proposal guard:** the checked English proposal uses the exact CTA and user-provided colors; the validator rejects malformed/repeated prose, extra unsupported fields, and altered destinations. This doesn't certify unrestricted agent behavior.
+- **SEO/AEO/GEO:** source checks 10/10 on the protected preview. Synthetic regressions: missing image, empty answer, and trying to release a noindex preview failed as intended; a preconfigured synthetic release file passed source checks only.
+- **Images:** two original SVGs decoded at all four Chromium widths/direction scenarios, with supplied alt and dimensions; no horizontal overflow or outbound HTTP requests. Links, focus and local CTA still work. No real indexing, AI-citation, ranking, production lead, or accessibility-conformance result is claimed.
+- **Focused English proposal serialization:** actual local Qwen output parsed as JSON and exactly matched both supplied deterministic options, including hex values, CTA label, and same-page target. This tested faithful serialization of a known structure, not free-form design quality.

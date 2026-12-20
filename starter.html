@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="A local demonstration of a simple, focused landing page that plans a study session.">
 <meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Make a 25-minute study plan | Session Draft">
+<meta property="og:description" content="A local example of a short study plan with one clear next action.">
 <title>Make a 25-minute study plan | Session Draft</title>
 <style>
 *{box-sizing:border-box}
@@ -19,7 +21,7 @@ p{max-inline-size:55ch}.eyebrow{font-size:.88rem;font-weight:750;letter-spacing:
 .cta:hover{background:var(--deep);text-decoration:underline;text-underline-offset:.18em}
 :focus-visible{outline:.2rem solid #a13c16;outline-offset:.25rem}
 .skip{position:absolute;inset-inline-start:1rem;inset-block-start:1rem;transform:translateY(-160%);padding:.7rem;background:white;color:var(--ink)}
-.skip:focus{transform:none}.sample{padding:clamp(1rem,4vw,2.8rem);background:var(--mint);border:1px solid var(--line);border-radius:1.25rem;box-shadow:.55rem .55rem 0 #cbd6c9;min-inline-size:0}
+.skip:focus{transform:none}.visual{display:block;inline-size:100%;block-size:auto;border-radius:.85rem}.hero-visual{margin-block-end:1rem}.plan-visual{max-inline-size:32rem;margin-block:1.4rem}.sample{padding:clamp(1rem,4vw,2.8rem);background:var(--mint);border:1px solid var(--line);border-radius:1.25rem;box-shadow:.55rem .55rem 0 #cbd6c9;min-inline-size:0}
 .slots{padding:0;list-style:none}.slots li{display:flex;gap:.8rem;align-items:baseline;margin-block:1rem;overflow-wrap:anywhere}.slots strong{white-space:nowrap}
 .steps{border-block-start:1px solid var(--line);padding-block:2rem}.steps li{padding-block:.3rem}
 footer{padding-block:1.2rem 2rem}
@@ -34,10 +36,10 @@ footer{padding-block:1.2rem 2rem}
 <div><p class="eyebrow">LOCAL DEMO · NO SIGN-UP</p><h1 id="offer">Plan one focused study block.</h1>
 <p>Turn a broad task into a 25-minute session with a clear finish line. Try a complete example before you make your own.</p>
 <a class="cta" data-primary-cta href="#plan">See the 25-minute plan <span aria-hidden="true">›</span></a></div>
-<div class="sample" aria-label="Illustrative 25-minute session"><p class="eyebrow">THE SESSION AT A GLANCE</p>
+<div class="sample" aria-label="Illustrative 25-minute session"><img class="visual hero-visual" src="session-hero.svg" width="640" height="400" alt="An illustrated timer beside a three-step study checklist" fetchpriority="high"><p class="eyebrow">THE SESSION AT A GLANCE</p>
 <ul class="slots"><li><strong>05 min</strong><span>Pick the question</span></li><li><strong>15 min</strong><span>Work through one example</span></li><li><strong>05 min</strong><span>Write a short recall note</span></li></ul></div>
 </section>
-<section class="steps" id="plan" tabindex="-1" aria-labelledby="plan-title"><h2 id="plan-title">The 25-minute plan</h2><ol><li>Write one specific question you want to answer.</li><li>Solve one worked example without switching tasks.</li><li>Close your notes and explain the answer in a sentence.</li></ol>
+<section class="steps" id="plan" tabindex="-1" aria-labelledby="plan-title"><h2 id="plan-title">The 25-minute plan</h2><p data-direct-answer>A 25-minute study plan gives you five minutes to choose a question, 15 to work through one example, and five to write a recall note. This example runs offline, with no account or tracking.</p><img class="visual plan-visual" src="session-steps.svg" width="600" height="210" alt="Study plan timeline: five minutes to choose, fifteen to work, five to recall" loading="lazy" decoding="async"><ol><li>Write one specific question you want to answer.</li><li>Solve one worked example without switching tasks.</li><li>Close your notes and explain the answer in a sentence.</li></ol>
 <details><summary>Do I need an account?</summary><p>No. This local example does not collect or send data.</p></details></section>
 </main>
 <footer><p>Session Draft is a synthetic example for the Landing Page Agent Kit.</p></footer>

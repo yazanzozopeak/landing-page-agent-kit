@@ -1,0 +1,31 @@
+{
+  "offer": "Offline 25-minute study plan",
+  "audience": "English-speaking university students",
+  "trafficSource": "Telegram",
+  "language": "en",
+  "direction": "ltr",
+  "goal": "Read the example plan locally",
+  "ctaLabel": "See the 25-minute plan",
+  "ctaHref": "#plan",
+  "assetPlan": "Original local illustrations; no photos, logos, or invented proof",
+  "styleA": "Warm editorial page with a tall preview card",
+  "styleB": "Dark navy utility page with a compact checklist",
+  "paletteA": {
+    "surface": "#FFFAF2",
+    "accent": "#184D3C",
+    "buttonText": "#FFFFFF"
+  },
+  "paletteB": {
+    "surface": "#111A2E",
+    "accent": "#254883",
+    "buttonText": "#FFFFFF"
+  },
+  "tests": [
+    "320px and 390px no horizontal overflow",
+    "keyboard CTA focus and local destination",
+    "both images load and have appropriate alt text",
+    "preview discovery checks"
+  ],
+  "selectedDirection": null,
+  "userApprovedPreview": false
+}

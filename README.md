@@ -23,3 +23,9 @@ Starter uses a local anchor, no analytics, no login, and no lead form. Do not de
 ## Guided QA for weaker models
 
 Run `node intake-gate.mjs propose intake.example.json` for two input-backed design directions. Run `node --test intake-gate.test.mjs` for the validator tests. The `build` mode refuses incomplete records and unapproved design choices; the host, not the model, controls whether write tools are enabled. The example is intentionally unapproved. [Field test](FIELD-TEST.md) records what the local model actually did.
+
+## SEO, AEO and GEO
+
+Read [the discoverability and image checks](DISCOVERABILITY.md). The starter is an English preview with two local illustrations. For an Arabic build, set language and direction properly and rewrite copy and alt text in Arabic; do not just flip layout. Run `node check-discoverability.mjs starter.html preview` before handoff. For a model-independent interview, run `node intake-gate.mjs ask en` (or `ask ar`).
+
+Use [the English sample intake](intake.en.example.json) or [the Arabic sample intake](intake.example.json) to see the required answers. Both are synthetic and intentionally unapproved.
