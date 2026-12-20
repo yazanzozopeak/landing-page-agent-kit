@@ -23,7 +23,7 @@ p{max-inline-size:55ch}.eyebrow{font-size:.88rem;font-weight:750;letter-spacing:
 .skip{position:absolute;inset-inline-start:1rem;inset-block-start:1rem;transform:translateY(-160%);padding:.7rem;background:white;color:var(--ink)}
 .skip:focus{transform:none}.visual{display:block;inline-size:100%;block-size:auto;border-radius:.85rem}.hero-visual{margin-block-end:1rem}.plan-visual{max-inline-size:32rem;margin-block:1.4rem}.sample{padding:clamp(1rem,4vw,2.8rem);background:var(--mint);border:1px solid var(--line);border-radius:1.25rem;box-shadow:.55rem .55rem 0 #cbd6c9;min-inline-size:0}
 .slots{padding:0;list-style:none}.slots li{display:flex;gap:.8rem;align-items:baseline;margin-block:1rem;overflow-wrap:anywhere}.slots strong{white-space:nowrap}
-.steps{border-block-start:1px solid var(--line);padding-block:2rem}.steps li{padding-block:.3rem}
+.steps{padding:clamp(1.1rem,4vw,2.5rem);background:#102e27;color:#f4fcf8;border-radius:1.15rem;scroll-margin-block-start:1rem}.steps h2{margin-block-start:0}.steps .visual{margin-block:1.3rem}.plan-grid{display:grid;gap:.7rem;margin-block:1.3rem 0}.plan-grid div{background:#1d4036;border:1px solid #6d9886;border-radius:.7rem;padding:.85rem;min-inline-size:0}.plan-grid dt{font-size:.91rem;color:#d1ebdf;font-weight:750}.plan-grid dd{margin:0;margin-block-start:.25rem}.closing{margin-block:clamp(1.2rem,5vw,3rem);padding-block:clamp(1.2rem,4vw,2.4rem);border-block-end:1px solid var(--line)}summary{display:list-item;min-block-size:3rem;padding-block:.69rem;cursor:pointer;font-weight:650;overflow-wrap:anywhere}details+details{border-block-start:1px solid var(--line)}.return{background:var(--mint);padding:clamp(1rem,4vw,1.8rem);border:1px solid var(--line);border-radius:.85rem;margin-block-start:1rem}.return p{margin-block-start:0}@media(min-width:44rem){.plan-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 footer{padding-block:1.2rem 2rem}
 @media(min-width:58rem){.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
@@ -39,8 +39,16 @@ footer{padding-block:1.2rem 2rem}
 <div class="sample" aria-label="Illustrative 25-minute session"><img class="visual hero-visual" src="session-hero.svg" width="640" height="400" alt="An illustrated timer beside a three-step study checklist" fetchpriority="high"><p class="eyebrow">THE SESSION AT A GLANCE</p>
 <ul class="slots"><li><strong>05 min</strong><span>Pick the question</span></li><li><strong>15 min</strong><span>Work through one example</span></li><li><strong>05 min</strong><span>Write a short recall note</span></li></ul></div>
 </section>
-<section class="steps" id="plan" tabindex="-1" aria-labelledby="plan-title"><h2 id="plan-title">The 25-minute plan</h2><p data-direct-answer>A 25-minute study plan gives you five minutes to choose a question, 15 to work through one example, and five to write a recall note. This example runs offline, with no account or tracking.</p><img class="visual plan-visual" src="session-steps.svg" width="600" height="210" alt="Study plan timeline: five minutes to choose, fifteen to work, five to recall" loading="lazy" decoding="async"><ol><li>Write one specific question you want to answer.</li><li>Solve one worked example without switching tasks.</li><li>Close your notes and explain the answer in a sentence.</li></ol>
-<details><summary>Do I need an account?</summary><p>No. This local example does not collect or send data.</p></details></section>
+<section class="steps" id="plan" tabindex="-1" aria-labelledby="plan-title"><h2 id="plan-title">The 25-minute plan</h2><p data-direct-answer>A 25-minute study plan gives you five minutes to choose a question, 15 to work through one example, and five to write a recall note. This example runs offline, with no account or tracking.</p><img class="visual plan-visual" src="session-steps.svg" width="600" height="210" alt="Study plan timeline: five minutes to choose, fifteen to work, five to recall" loading="lazy" decoding="async"><dl class="plan-grid" data-example-proof>
+<div><dt>05 min · Choose</dt><dd>Write one specific question you want to answer.</dd></div>
+<div><dt>15 min · Work</dt><dd>Solve one worked example without switching tasks.</dd></div>
+<div><dt>05 min · Recall</dt><dd>Close your notes and explain the answer in a sentence.</dd></div>
+</dl></section>
+<section class="closing" aria-labelledby="questions-title"><h2 id="questions-title">Before you begin</h2>
+<details><summary>Do I need an account?</summary><p>No. This local example does not collect or send data.</p></details>
+<details><summary>What should I write at the end?</summary><p>Write one sentence that answers your first question without looking back at your notes.</p></details>
+<aside class="return" aria-label="Return to the study plan"><p>Keep the example in view while you set up your session.</p><a class="cta" data-repeat-cta href="#plan">See the 25-minute plan <span aria-hidden="true">›</span></a></aside>
+</section>
 </main>
 <footer><p>Session Draft is a synthetic example for the Landing Page Agent Kit.</p></footer>
 </body></html>

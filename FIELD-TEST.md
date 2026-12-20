@@ -15,3 +15,10 @@
 - **SEO/AEO/GEO:** source checks 10/10 on the protected preview. Synthetic regressions: missing image, empty answer, and trying to release a noindex preview failed as intended; a preconfigured synthetic release file passed source checks only.
 - **Images:** two original SVGs decoded at all four Chromium widths/direction scenarios, with supplied alt and dimensions; no horizontal overflow or outbound HTTP requests. Links, focus and local CTA still work. No real indexing, AI-citation, ranking, production lead, or accessibility-conformance result is claimed.
 - **Focused English proposal serialization:** actual local Qwen output parsed as JSON and exactly matched both supplied deterministic options, including hex values, CTA label, and same-page target. This tested faithful serialization of a known structure, not free-form design quality.
+
+## Cruip-inspired layout revision
+- Original HTML/CSS structure only: no Cruip code, React/Tailwind, copy, or artwork.
+- Starter source checks 16/16; discoverability 10/10; intake gate 10/10.
+- Chromium 158: PASS at 320×640, 390×640, 1280×850, plus RTL layout at 390×640 with English demo copy. At 320 and 390 wide the primary CTA finished at 377 and 352 CSS px from the top, and measured 48 CSS px high. Both CTAs kept the exact same text and destination, reached with the keyboard. Enter and Space toggled the native disclosure. Both local images decoded; zero unexpected HTTP requests and page errors.
+- Calculated contrast for the demonstration band's three text/background pairs: 9.06:1 to 13.96:1. This does not assert WCAG conformance or the contrast of illustrative SVG strokes.
+- Not run: translated Arabic copy, screen reader, Lighthouse/LCP, live search/citations and production conversion.

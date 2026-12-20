@@ -6,11 +6,12 @@ const check=(n,f)=>{try{assert.ok(f());console.log('PASS '+n)}catch(e){console.e
 const ids=hits(/\bid="([^"]+)"/g).map(m=>m[1]);
 const links=hits(/\bhref="#([^"]+)"/g).map(m=>m[1]);
 const cta=hits(/<a\b[^>]*\bdata-primary-cta\b[^>]*href="#([^"]+)"[^>]*>([^<]+)/g);
+const repeat=hits(/<a\b[^>]*\bdata-repeat-cta\b[^>]*href="#([^"]+)"[^>]*>([^<]+)/g);
 check('valid page declaration',()=>/^<!doctype html>/i.test(html));
 check('language and direction',()=>/<html lang="en" dir="ltr">/.test(html));
 check('unique h1',()=>hits(/<h1[\s>]/gi).length===1);
 check('unique navigation IDs',()=>new Set(ids).size===ids.length);
-check('skip and action anchors resolve',()=>links.length===2&&links.every(id=>ids.includes(id)));
+check('skip and action anchors resolve',()=>links.length===3&&links.every(id=>ids.includes(id)));
 check('one real descriptive primary CTA',()=>cta.length===1&&cta[0][1]==='plan'&&cta[0][2].trim().length>10);
 check('native action controls',()=>!/<(?:div|span)[^>]*role="button"|onclick\s*=/i.test(html));
 check('visible focus rule present',()=>/:focus-visible\s*\{[^}]*outline\s*:/i.test(html));
@@ -19,5 +20,7 @@ check('viewport and responsive media rules present',()=>/name="viewport"/.test(h
 check('reduced motion rule present',()=>/prefers-reduced-motion:reduce/.test(html));
 check('preview is noindex',()=>/name="robots" content="noindex,nofollow"/.test(html));
 check('no remote assets, JS, or real form',()=>!/(?:\b(?:src|href|action)\s*=\s*["'](?:https?:)?\/\/|<script\b|<form\b|@import\b)/i.test(html));
+check('closing CTA repeats exact first label and destination',()=>cta.length===1&&repeat.length===1&&repeat[0][1]===cta[0][1]&&repeat[0][2].trim()===cta[0][2].trim());
+check('one native Q&A section and no fabricated proof markers',()=>hits(/<details>/g).length===2&&hits(/<summary>/g).length===2&&hits(/data-example-proof/g).length===1&&!/testimonial|verified customer|star rating/i.test(html));
 check('starter under 100 kB',()=>Buffer.byteLength(html)<100000);
 console.log('Scope: static source assertions only. Browser, actual RTL, keyboard and lab metrics: NOT RUN.');

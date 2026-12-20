@@ -52,3 +52,7 @@ Ask for the page language and market; support English (LTR) and Arabic (RTL). An
 Read DISCOVERABILITY.md before coding. Include at least one actual local visual (original or verified reusable), its attribution/provenance, and a discovery report. Use the structured proposal from the intake gate if the model repeats, adds facts, or changes an approved field. Never infer an approval, remote result, or crawl/indexing success.
 
 For low-capability agents, render the interview deterministically with `node intake-gate.mjs ask en` or `ask ar`. Verify structured proposals with `node intake-gate.mjs check-proposal intake.json candidate.json`; on any parse failure or mismatch, discard the model draft and render `propose` from approved intake data. The validator is not authorization and does not edit files.
+
+## Reference-driven layout without cloning
+
+If a user provides a design reference, record the URL and extract a few layout or accessibility principles, not visual identity, copied sections, text or assets. Prefer a simple first screen (visible offer + one CTA before media on small phones), one contrasting section that demonstrates the benefit, and native Q&A only if it helps. A repeat CTA must preserve exactly the same label and destination and must not introduce another goal. If proof is missing, show the product or a labeled example instead of a testimonial. See CRUIP-REFERENCE.md.

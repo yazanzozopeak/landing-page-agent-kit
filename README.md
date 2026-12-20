@@ -29,3 +29,5 @@ Run `node intake-gate.mjs propose intake.example.json` for two input-backed desi
 Read [the discoverability and image checks](DISCOVERABILITY.md). The starter is an English preview with two local illustrations. For an Arabic build, set language and direction properly and rewrite copy and alt text in Arabic; do not just flip layout. Run `node check-discoverability.mjs starter.html preview` before handoff. For a model-independent interview, run `node intake-gate.mjs ask en` (or `ask ar`).
 
 Use [the English sample intake](intake.en.example.json) or [the Arabic sample intake](intake.example.json) to see the required answers. Both are synthetic and intentionally unapproved.
+
+See [how the starter adapts three Cruip principles without copying code or media](CRUIP-REFERENCE.md).

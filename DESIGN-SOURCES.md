@@ -13,3 +13,5 @@
 **Asset record:** file | source page | creator | license/version | attribution and placement | edits | date checked. Use CC0/original SVG when attribution or asset rights are unclear; respect any license conditions. Don't ship NC material for commercial use, ND material you edited, or SA material unless you can meet its obligations. Search filters are a starting point, not proof.
 
 **Starter provenance:** original `session-hero.svg` (timer and checklist) and `session-steps.svg` (timeline) authored for this demo, plus synthetic copy; no imported assets, fonts, icons, logo, reviews, or customer data. For those two assets: source is this kit, author is this project, no third-party attribution applies, and no third-party content was used. No repo-wide open-source license has been selected. No paid references are required.
+
+A concrete reference breakdown is in [Cruip pattern transfer](CRUIP-REFERENCE.md). Only broad design ideas were applied; no upstream asset or implementation is included.
