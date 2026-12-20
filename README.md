@@ -1,2 +1,21 @@
-# landing-page-agent-kit
-Playbook, starter and test gates for agents shipping single-purpose landing pages. English / العربية.
+# Landing Page Agent Kit
+
+[العربية](#العربية)
+
+A practical, agent-readable workflow for one landing page, one audience, and one action. Not a branding kit or deployment tool.
+
+1. Give your coding agent [AGENTS.md](AGENTS.md) and [SKILL.md](SKILL.md).
+2. It should interview you before building and recommend one of two visual options.
+3. Inspect [starter.html](starter.html) in a browser, read [design and media sources](DESIGN-SOURCES.md), and use [the evidence checklist](EVIDENCE.md).
+4. Run `node qa.mjs`. These are static checks, not proof that browser, print, keyboard, or accessibility tests passed.
+
+Starter uses a local anchor, no analytics, no login, and no lead form. Do not deploy without an explicit release decision.
+
+## العربية
+
+ريبو خاص بمهمة واحدة: خلي الإيجنت يسألك عن العرض والجمهور، اللون والستايل، نص الزر ووجهته، وموبايل/عربي/اختبارات التسليم **قبل** ما يبني الصفحة. بعد جوابك بيعطيك اتجاهين وبيوصي بواحد، وبعد موافقتك بينفّذ ويصلّح الأخطاء ويرجع يفحص.
+
+- [تعليمات الإيجنت](AGENTS.md) و[خطوات المهارة](SKILL.md)
+- [مراجع التصميم والصور المرخّصة](DESIGN-SOURCES.md)
+- [مثال الصفحة](starter.html): نزّله وافتحه محلياً؛ ما في تسجيل أو إرسال بيانات.
+- [سجل فحوص التسليم](EVIDENCE.md): ينفصل المنفّذ عن الفحص اللي ما انعمل.

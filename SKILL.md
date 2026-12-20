@@ -1,0 +1,36 @@
+---
+name: build-single-purpose-landing-page
+description: Interview the user, propose two design directions, build one conversion-focused landing page, and verify it with responsive, accessible, local acceptance checks. Not for rebrands, multi-page sites, production deployment, or live lead collection.
+---
+
+# Build a single-purpose landing page
+
+## 1 · Interview in the user's language
+
+Ask unanswered questions before building. Offer short choices and a recommendation when the person has no preference. Split any large list into two batches; do not force the user to choose trivia. Collect these fields:
+
+- What is offered, to whom, in which language/market, and from which traffic source? What doubt does that visitor bring?
+- What's the one desired action: try, read, download, join, contact, or buy? Give the exact destination and approved label. If unavailable, ask; use a clearly labeled local demo anchor only in a preview, never a false success screen.
+- What visual result fits: light editorial, polished dark, practical product demo, or another reference? Ask for preferred and forbidden colors, light/dark preference, spacing density, and a reference to borrow a principle from. Do not request a logo or brand guide as a requirement.
+- Which CTA style? Ask about label verb, corner shape, optional icon and position. Recommend a solid primary button with a clear verb, not a vague “Submit” or two rival actions.
+- What headline facts, images, product screenshots, or social proof are verified and authorized? If missing, choose original illustration or show actual process; don't invent trust.
+- What sections and locale requirements matter? Ask whether Arabic/RTL is needed, and what can be removed.
+- Which tests decide delivery: priority phone/desktop browsers, keyboard, RTL, form or download flow, performance budget? Explain what local automation can check versus a live site.
+
+Confirm with a one-line contract: audience, outcome, destination, palette, visual direction, proof source, devices and test plan. Provide two real directions with concrete color values, a proposed CTA, and a sketch of mobile ordering; choose one recommendation. If the user explicitly delegates decisions, record defaults and continue. If authorization for a real service or asset is unresolved, build only a labeled local preview.
+
+## 2 · Source design without copying
+
+Read DESIGN-SOURCES.md. Use up to two references: write down a principle from each (hierarchy, spacing, form errors), then create original copy, layout, and styling. For every media file record source URL, creator, license/version, allowed use, attribution, edits, and retrieval date. If rights are unclear, don't use it. Choose local assets and size them; never hotlink by default. Section order should serve the offer, not a template quota.
+
+## 3 · Build the smallest page that earns the click
+
+Use semantic landmarks, one visible H1, specific benefit before features, a real example or verified proof when available, and one clear next action. Suggested mobile order: offer + primary CTA, one useful illustration/demo, how it works, relevant objections, repeated identical CTA only if useful. Omit any unsupported claim. Use layout rhythm and strong contrast, not effects as a substitute for visual hierarchy.
+
+**Button specification.** Use `<a href>` for navigation and `<button type>` for actions. Use one solid accent for the primary action; keep secondary controls visibly quieter. Default target at least 44×44 CSS px as a kit design budget; keep visible keyboard focus, hover feedback, and a clear disabled/busy state if there is async work. Keep the label descriptive, preserve focus after errors, and suppress duplicate submissions. Use logical CSS for RTL. Don't make clickable divs, empty # links, or fake confirmations.
+
+No analytics, cookies, remote form posts, or deployment unless independently approved. For mock forms, reject invalid input without sending, accept a valid synthetic submission exactly once, preserve input on failure, and never hit a real service.
+
+## 4 · Verify, correct, hand over
+
+Run `node qa.mjs` for the bundled no-backend example. For real browser checks, use the authorized preview: 320/390/1280 widths, and actual Arabic RTL if applicable; check no horizontal overflow, visible primary action, readable text, and keyboard navigation and focus. Inspect WCAG 2.2 criteria relevant to the page and check contrast; no conformance claim from a short checklist. Check screenshots at each target viewport; validate link destinations, real success/error states only in isolated fixtures, and no unexpected network/console errors. Record exact observations in EVIDENCE.md. If available, measure three cold mobile lab runs and report median LCP/CLS and the test setup; don't report field INP from lab data. Failed or unrun required checks mean "preview, not ready for release", not a fake pass.

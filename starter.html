@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A local demonstration of a simple, focused landing page that plans a study session.">
+<meta name="robots" content="noindex,nofollow">
+<title>Make a 25-minute study plan | Session Draft</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--paper:#fffaf2;--ink:#142923;--green:#184d3c;--deep:#123b2e;--line:#c7d5c9;--mint:#d9efe4}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,sans-serif;line-height:1.58}
+main,footer{max-inline-size:68rem;margin-inline:auto;padding-inline:clamp(1rem,4vw,3rem)}
+.hero{padding-block:clamp(2rem,7vw,6rem);display:grid;gap:clamp(1.5rem,5vw,4rem);align-items:center}
+h1{font-size:clamp(2.35rem,7vw,5.6rem);line-height:1.01;letter-spacing:-.05em;margin-block:.2em .35em;max-inline-size:11ch;overflow-wrap:normal}
+h2{font-size:clamp(1.5rem,4vw,2.5rem);line-height:1.18}
+p{max-inline-size:55ch}.eyebrow{font-size:.88rem;font-weight:750;letter-spacing:.09em}
+.cta{box-sizing:border-box;display:inline-flex;align-items:center;gap:.7em;min-block-size:3rem;min-inline-size:3rem;max-inline-size:100%;padding:.75rem 1.25rem;border-radius:.62rem;background:var(--green);color:white;text-decoration:none;font-weight:750;line-height:1.25}
+.cta:hover{background:var(--deep);text-decoration:underline;text-underline-offset:.18em}
+:focus-visible{outline:.2rem solid #a13c16;outline-offset:.25rem}
+.skip{position:absolute;inset-inline-start:1rem;inset-block-start:1rem;transform:translateY(-160%);padding:.7rem;background:white;color:var(--ink)}
+.skip:focus{transform:none}.sample{padding:clamp(1rem,4vw,2.8rem);background:var(--mint);border:1px solid var(--line);border-radius:1.25rem;box-shadow:.55rem .55rem 0 #cbd6c9;min-inline-size:0}
+.slots{padding:0;list-style:none}.slots li{display:flex;gap:.8rem;align-items:baseline;margin-block:1rem;overflow-wrap:anywhere}.slots strong{white-space:nowrap}
+.steps{border-block-start:1px solid var(--line);padding-block:2rem}.steps li{padding-block:.3rem}
+footer{padding-block:1.2rem 2rem}
+@media(min-width:58rem){.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main" tabindex="-1">
+<section class="hero" aria-labelledby="offer">
+<div><p class="eyebrow">LOCAL DEMO · NO SIGN-UP</p><h1 id="offer">Plan one focused study block.</h1>
+<p>Turn a broad task into a 25-minute session with a clear finish line. Try a complete example before you make your own.</p>
+<a class="cta" data-primary-cta href="#plan">See the 25-minute plan <span aria-hidden="true">›</span></a></div>
+<div class="sample" aria-label="Illustrative 25-minute session"><p class="eyebrow">THE SESSION AT A GLANCE</p>
+<ul class="slots"><li><strong>05 min</strong><span>Pick the question</span></li><li><strong>15 min</strong><span>Work through one example</span></li><li><strong>05 min</strong><span>Write a short recall note</span></li></ul></div>
+</section>
+<section class="steps" id="plan" tabindex="-1" aria-labelledby="plan-title"><h2 id="plan-title">The 25-minute plan</h2><ol><li>Write one specific question you want to answer.</li><li>Solve one worked example without switching tasks.</li><li>Close your notes and explain the answer in a sentence.</li></ol>
+<details><summary>Do I need an account?</summary><p>No. This local example does not collect or send data.</p></details></section>
+</main>
+<footer><p>Session Draft is a synthetic example for the Landing Page Agent Kit.</p></footer>
+</body></html>
