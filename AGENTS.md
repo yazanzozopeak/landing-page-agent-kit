@@ -26,6 +26,8 @@ Stop after the questions. Wait for the human reply.
 
 ## Visible phase state
 
+For an approved bounded checklist preview, prefer the [one-run command](ONE-RUN.md). It does not let the model choose which tests to run. Do not call the command until the user has approved the populated intake and image route.
+
 If a small model omits the photo question or invents answers, run the fixed interview using intake-gate.mjs. During BUILD, keep approved language, action and prepared photo outside model-written copy. Prefer the bounded preview renderer where appropriate, and run the action and actual browser checks in [SAFE-PREVIEW.md](SAFE-PREVIEW.md). A successful PNG check does not mean the page is usable.
 
 Use one explicit phase per reply:

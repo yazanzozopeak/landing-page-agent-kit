@@ -1,0 +1,69 @@
+{
+  "title": "Taste your next cup with intention",
+  "theme": "sage",
+  "intake": {
+    "offer": "Offline coffee tasting checklist",
+    "audience": "New home coffee drinkers",
+    "trafficSource": "Friend shares a link",
+    "language": "en",
+    "direction": "ltr",
+    "goal": "Compare the aroma, sip, and cooler flavor locally",
+    "ctaLabel": "Open the tasting checklist",
+    "ctaHref": "#tasting",
+    "assetPlan": "Toni Cuenca CC0 photograph of a white cup of black coffee on beans",
+    "styleA": "Warm editorial",
+    "styleB": "Cool checklist-first",
+    "buttonTreatmentA": "Solid green",
+    "buttonTreatmentB": "Solid blue",
+    "mobileOrderA": [
+      "Offer and CTA",
+      "Photo",
+      "Checklist"
+    ],
+    "mobileOrderB": [
+      "Offer and CTA",
+      "Checklist",
+      "Photo"
+    ],
+    "paletteA": {
+      "surface": "#F5F1E5",
+      "accent": "#205842",
+      "buttonText": "#FFFFFF"
+    },
+    "paletteB": {
+      "surface": "#F4F6FB",
+      "accent": "#264877",
+      "buttonText": "#FFFFFF"
+    },
+    "tests": [
+      "Keyboard",
+      "320/390/1280",
+      "Local PNG",
+      "No outbound network"
+    ],
+    "selectedDirection": null,
+    "userApprovedPreview": false
+  },
+  "asset": {
+    "kind": "licensed-photo",
+    "credit": "Toni Cuenca",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coffee_cup_on_coffee_beans.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checkedOn": "2026-12-21",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Coffee_cup_on_coffee_beans.jpg",
+    "width": 768,
+    "height": 480
+  },
+  "copy": {
+    "eyebrow": "Coffee field guide",
+    "lead": "Notice the aroma, take a comfortable sip, and see how the flavour changes as the cup cools.",
+    "alt": "Black coffee in a white cup surrounded by coffee beans",
+    "sectionTitle": "Three things to notice",
+    "items": [
+      "Smell the coffee before sipping.",
+      "Take a small sip once it is cool enough.",
+      "Compare the flavour after the cup cools."
+    ]
+  }
+}

@@ -13,6 +13,8 @@ Build **one landing page for one audience and one action**. This kit gives a cod
 
 ## Local checks
 
+Agents can [build and test the approved preview in one run](ONE-RUN.md), with mandatory actual Chromium checks.
+
 For a small model, try [the bounded preview workflow](SAFE-PREVIEW.md): editable copy and a real photo without allowing the model to replace layout, language, or the approved CTA.
 
 With Node.js 20 or later, from the repository root:
