@@ -62,4 +62,12 @@ For low-capability agents, render the interview deterministically with `node int
 
 ## Reference-driven layout without cloning
 
-If a user provides a design reference, record the URL and extract a few layout or accessibility principles, not visual identity, copied sections, text or assets. Prefer a simple first screen (visible offer + one CTA before media on small phones), one contrasting section that demonstrates the benefit, and native Q&A only if it helps. A repeat CTA must preserve exactly the same label and destination and must not introduce another goal. If proof is missing, show the product or a labeled example instead of a testimonial. Use [the design atlas](DESIGN-PATTERNS.md) to choose the section sequence, and [the Cruip notes](CRUIP-REFERENCE.md) for concrete layout principles. A reference-list entry does not authorize use of its code or assets.
+If a user provides a design reference, record the URL and extract a few layout or accessibility principles, not visual identity, copied sections, text or assets. Prefer a simple first screen (visible offer + one CTA before media on small phones), one contrasting section that demonstrates the benefit, and native Q&A only if it helps. A repeat CTA must preserve exactly the same label and destination and must not introduce another goal. If proof is missing, show the product or a labeled example instead of a testimonial. Use [the design atlas](DESIGN-PATTERNS.md) to choose the section sequence, [the design recipes](DESIGN-RECIPES.md) for curated visual archetypes and anti-slop rules, and [the Cruip notes](CRUIP-REFERENCE.md) for concrete layout principles. A reference-list entry does not authorize use of its code or assets.
+
+## Superpower workflow for any agent (including small/weak models)
+
+When an agent struggles to invent strong visual directions or pick accessible palettes, run these deterministic local helpers instead of guessing:
+
+1. **ASK:** `node intake-gate.mjs ask ar` (or `en`) — present only unanswered questions with quick choices.
+2. **PROPOSE:** `node design-brain.mjs recommend --goal <product|download|service|registration> --mood <light|dark|bold|warm|editorial|arabic> --lang <ar|en>` — returns two contrasting, WCAG-verified (`>= 4.5:1`) directions (A & B) with font pairings, button treatments, mobile section orders, and vetted inspiration sources from [DESIGN-SOURCES.md](DESIGN-SOURCES.md). Validate the resulting intake with `node intake-gate.mjs propose intake.json`.
+3. **AUDIT BEFORE HANDOFF:** Run `node design-brain.mjs audit-copy <file>` to catch generic AI-slop copy or vague CTAs, then run `node qa.mjs` and the browser/photo/discoverability checks.
