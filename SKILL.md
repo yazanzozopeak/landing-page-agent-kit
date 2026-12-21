@@ -35,6 +35,8 @@ No analytics, cookies, remote form posts, or deployment unless independently app
 
 ## 4 · Verify, correct, hand over
 
+For a small model or after any missing/double CTA, wrong direction, or unapproved palette, use [SAFE-PREVIEW.md](SAFE-PREVIEW.md) to lock the approved layout, action and source. Run the action check independently of photo/discovery checks. Test first-screen CTA visibility and keyboard activation to a real target, not just a changed URL hash.
+
 Run `node qa.mjs` for the bundled no-backend example. For real browser checks, use the authorized preview: 320/390/1280 widths, and actual Arabic RTL if applicable; check no horizontal overflow, visible primary action, readable text, and keyboard navigation and focus. Inspect WCAG 2.2 criteria relevant to the page and check contrast; no conformance claim from a short checklist. Check screenshots at each target viewport; validate link destinations, real success/error states only in isolated fixtures, and no unexpected network/console errors. Record the chosen family/direction and exact observations in EVIDENCE.md. Test any family-specific action locally where possible; otherwise mark it not run. If available, measure three cold mobile lab runs and report median LCP/CLS and the test setup; don't report field INP from lab data. Failed or unrun required checks mean "preview, not ready for release", not a fake pass.
 
 ## 5 · Discovery and images are required
