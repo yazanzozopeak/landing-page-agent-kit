@@ -23,3 +23,7 @@ Earlier experiments with SVG artwork are still in the [demos folder](../demos/RE
 ## 06 · Library self-repair | تصحيح تجربة المكتبة
 
 [View the before/after explanation, mobile and desktop screenshots, and runnable preview](06-library-repaired.md) · [الشرح العربي ونتيجة تجربة المستخدم](06-library-repaired.md#بالعربي).
+
+## 07 · Windowsill basil RTL | ريحان الشباك
+
+[See the actual Arabic trial, screenshots, failure case and runnable preview](07-basil-rtl.md).
