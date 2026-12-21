@@ -1,5 +1,8 @@
 # One-run preview after approval | تشغيل تلقائي بعد الموافقة
 
+For jobs with an approved structured brief and a model adapter, see [agent self-repair](AGENT-RETRY.md). It checks copy coverage and retries upstream of this command.
+
+
 The agent asks, proposes, and waits for one explicit human selection. Once the inputs and source are approved, the agent runs **one command** and does not stop between the photo, preview, and tests:
 
 ```sh

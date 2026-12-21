@@ -1,5 +1,8 @@
 # Landing Page Agent Kit
 
+[Agent self-repair and one-message intake](AGENT-RETRY.md): optional local model adapter, checklist coverage, and approval-safe retries.
+
+
 [العربية](README.ar.md)
 
 Build **one landing page for one audience and one action**. This kit gives a coding agent an interview, a design atlas, an original static starter, and checks to run before handoff. It does not build a brand, deploy a website, or collect leads.

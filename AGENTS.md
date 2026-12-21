@@ -1,5 +1,8 @@
 # Agent contract: one landing page, one action
 
+For a complete brief, use the optional [agent retry flow](AGENT-RETRY.md) without re-asking known details. Enforce one approved role per item and feed rejection back to the adapter. Never infer design or asset approval.
+
+
 Read SKILL.md before editing. For every new build, follow [PHOTO-WORKFLOW.md](PHOTO-WORKFLOW.md): ask the user to choose an openly licensed photo or photorealistic generated image; after approval the agent must prepare and integrate a local PNG, record provenance and test it. Existing SVG demos illustrate layout only. Apply this workflow only to a single-purpose landing page, not a brand redesign, a multi-page site, an app, a funnel with checkout, or an admin panel.
 
 1. **Discover before building.** For a new brief, first ask 6–8 numbered questions in the user's language. Cover the offer, audience and traffic source, one main action/destination, colors and visual direction, language/RTL, available proof/assets, and acceptance/device priorities. Skip answers already supplied, but ask about concrete gaps and offer sensible choices. Stop and wait; do not create the page on this first reply unless the user explicitly delegates the missing decisions.

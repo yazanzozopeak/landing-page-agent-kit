@@ -3,6 +3,9 @@ name: build-single-purpose-landing-page
 description: Interview the user, propose two design directions, build one conversion-focused landing page, and verify it with responsive, accessible, local acceptance checks. Not for rebrands, multi-page sites, production deployment, or live lead collection.
 ---
 
+For approved checklist jobs, the optional [agent retry flow](AGENT-RETRY.md) fixes rejected draft copy before building and keeps the asset and design approval gates.
+
+
 # Build a single-purpose landing page
 
 ## 1 · Interview in the user's language

@@ -35,8 +35,49 @@ export async function verifyInBrowser(dir,brief){
           const image=document.querySelector('img'), action=document.querySelector('[data-primary-cta=true]');
           const target=document.getElementById(anchor.slice(1));
           await image.decode();
+          await document.fonts.ready;
+          const heading=document.querySelector('h1');
+          const epsilon=0.75;
+          const textRects=element=>{
+            const range=document.createRange();
+            range.selectNodeContents(element);
+            return [...range.getClientRects()].filter(r=>r.width>epsilon&&r.height>epsilon);
+          };
+          const fit=(rects,element)=>{
+            if(!rects.length||!element.checkVisibility({opacityProperty:true,visibilityProperty:true}))return false;
+            let left=0,top=0,right=innerWidth,bottom=innerHeight;
+            for(let parent=element;parent&&parent!==document.documentElement;parent=parent.parentElement){
+              const style=getComputedStyle(parent);
+              const bounds=parent.getBoundingClientRect();
+              if(style.overflowX!=='visible'){
+                left=Math.max(left,bounds.left+parent.clientLeft);
+                right=Math.min(right,bounds.left+parent.clientLeft+parent.clientWidth);
+              }
+              if(style.overflowY!=='visible'){
+                top=Math.max(top,bounds.top+parent.clientTop);
+                bottom=Math.min(bottom,bounds.top+parent.clientTop+parent.clientHeight);
+              }
+            }
+            return rects.every(r=>r.left>=left-epsilon&&r.right<=right+epsilon&&r.top>=top-epsilon&&r.bottom<=bottom+epsilon);
+          };
+          const intersects=(a,b)=>Math.min(a.right,b.right)-Math.max(a.left,b.left)>epsilon&&Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top)>epsilon;
+          const headingLines=heading?textRects(heading):[], actionLines=textRects(action);
+          const ctaBox=action.getBoundingClientRect();
+          const lead=heading?.parentElement.querySelector('.lead');
+          const neighbours=[['lead',lead?textRects(lead):[]],['hero photo',[image.getBoundingClientRect()]]];
+          const mobileLayout=innerWidth===320?{
+            headingUnclipped:!!heading&&fit(headingLines,heading),
+            ctaLabelUnclipped:fit(actionLines,action),
+            overlaps:[
+              ...neighbours.flatMap(([label,rects])=>[
+                ...(headingLines.some(a=>rects.some(b=>intersects(a,b)))?['h1 / '+label]:[]),
+                ...(rects.some(b=>intersects(ctaBox,b))?['CTA / '+label]:[]),
+              ]),
+              ...(headingLines.some(a=>intersects(a,ctaBox))?['h1 / CTA']:[]),
+            ],
+          }:null;
           const a=action.getBoundingClientRect();
-          return {lang:document.documentElement.lang,dir:document.documentElement.dir,ctaLabel:action.textContent.trim(),ctaHeight:a.height,ctaInFirstScreen:a.top>=0&&a.bottom<=innerHeight&&a.left>=0&&a.right<=innerWidth,overflow:document.documentElement.scrollWidth>innerWidth,photo:[image.naturalWidth,image.naturalHeight],hasTarget:!!target,checkboxes:target?.querySelectorAll('input[type=checkbox]').length??0};
+          return {lang:document.documentElement.lang,dir:document.documentElement.dir,ctaLabel:action.textContent.trim(),ctaHeight:a.height,ctaInFirstScreen:a.top>=0&&a.bottom<=innerHeight&&a.left>=0&&a.right<=innerWidth,overflow:document.documentElement.scrollWidth>innerWidth,mobileLayout,photo:[image.naturalWidth,image.naturalHeight],hasTarget:!!target,checkboxes:target?.querySelectorAll('input[type=checkbox]').length??0};
         },{anchor:brief.ctaHref});
         await page.keyboard.press('Tab');
         const visibleFocus=await page.evaluate(()=>document.activeElement.matches('[data-primary-cta=true]')&&getComputedStyle(document.activeElement).outlineStyle!=='none');
@@ -47,6 +88,12 @@ export async function verifyInBrowser(dir,brief){
         const togglesItem=await page.locator('section input:checked').count()===1;
         assert.deepEqual([result.lang,result.dir],[brief.language,brief.language==='ar'?'rtl':'ltr']);
         assert.equal(result.ctaLabel,brief.ctaLabel);assert.ok(result.ctaHeight>=44);
+        if(result.mobileLayout){
+          const {headingUnclipped,ctaLabelUnclipped,overlaps}=result.mobileLayout;
+          assert.ok(headingUnclipped,'h1 text is hidden or clipped');
+          assert.ok(ctaLabelUnclipped,'primary CTA label is hidden or clipped');
+          assert.deepEqual(overlaps,[],'hero elements overlap: '+overlaps.join(', '));
+        }
         assert.ok(result.ctaInFirstScreen&&!result.overflow&&result.hasTarget);
         assert.deepEqual(result.photo,[brief.photo.width,brief.photo.height]);
         assert.equal(result.checkboxes,3);assert.ok(visibleFocus&&reachesTarget&&togglesItem);
