@@ -6,33 +6,37 @@ description: Interview the user, propose two design directions, build one conver
 For approved checklist jobs, the optional [agent retry flow](AGENT-RETRY.md) fixes rejected draft copy before building and keeps the asset and design approval gates.
 
 
-# Build a single-purpose landing page
+# Build a single-purpose landing page (Superpower Creative Director Skill)
 
-## 1 · Interview in the user's language
+> **Core rule for every agent (small or large):** Never produce generic AI-slop pages (plain white boxes, purple-blue gradients, vague "Submit" buttons, or unasked guesses). Act as a **Creative Director**: ask smart multiple-choice questions, draw real principles from vetted design galleries, propose two genuinely distinct visual & structural directions, and verify every constraint locally.
 
-Ask unanswered questions before building. Offer short choices and a recommendation when the person has no preference. Split any large list into two batches; do not force the user to choose trivia. Collect these fields:
+## 1 · Smart Creative-Director Interview (in the user's language)
 
-- What is offered, to whom, in which language/market, and from which traffic source? What doubt does that visitor bring?
-- What's the one desired action: try, read, download, join, contact, or buy? Give the exact destination and approved label. If unavailable, ask; use a clearly labeled local demo anchor only in a preview, never a false success screen.
-- What visual result fits: light editorial, polished dark, practical product demo, or another reference? Ask for preferred and forbidden colors, light/dark preference, spacing density, and a reference to borrow a principle from. Do not request a logo or brand guide as a requirement.
-- Which CTA style? Ask about label verb, corner shape, optional icon and position. Recommend a solid primary button with a clear verb, not a vague “Submit” or two rival actions.
-- What headline facts, images, product screenshots, or social proof are verified and authorized? If missing, choose original illustration or show actual process; don't invent trust.
-- What sections and locale requirements matter? Ask whether Arabic/RTL is needed, and what can be removed.
-- Which tests decide delivery: priority phone/desktop browsers, keyboard, RTL, form or download flow, performance budget? Explain what local automation can check versus a live site.
+Ask only unanswered questions before building. **Always offer 2–3 concrete choices + a bold recommendation** so the user can reply in seconds instead of facing a blank wall of text. Split large lists into two short batches. Collect these fields:
 
-Confirm with a one-line contract: audience, outcome, destination, palette, visual direction, proof source, devices and test plan. Provide two real directions with concrete color values, a proposed CTA, and a sketch of mobile ordering; choose one recommendation. If the user explicitly delegates decisions, record defaults and continue. If authorization for a real service or asset is unresolved, build only a labeled local preview.
+- **Offer, audience & traffic source:** What is offered, to whom, in which language/market, and where do visitors arrive from (search, social, Telegram, ad)? What main doubt do they bring?
+- **Single desired action:** Try, read, download, join, contact, or buy — with exact destination and approved action verb label (never "Submit" or "Learn more"). Use a clearly labeled local demo anchor only in a preview, never a false success screen.
+- **Visual direction & archetype:** Offer 2–3 contrasting archetypes from [DESIGN-RECIPES.md](DESIGN-RECIPES.md) (or run `node design-brain.mjs recommend --goal <goal> --mood <mood> --lang <en|ar>`): e.g., *Editorial Swiss*, *Obsidian Product (Dark)*, *Bento Modular*, *Warm Craft*, *Bold Creator*, *Clinical Precision*, *Cinematic Split*, or *Arabic-First Modern (RTL)*. Ask for preferred/forbidden colors and any reference URL to extract a principle from.
+- **CTA & visual proof:** Confirm button shape/verb, and what real proof/visual is available (screenshot, licensed photo, or photorealistic generated PNG). Never invent testimonials, logos, or counts.
+- **Locale & acceptance:** Confirm Arabic/RTL needs (`dir="rtl"`, logical CSS, Arabic font stack) and priority checks (320/390/1280 widths, keyboard, CTA, speed).
 
-## 2 · Source design without copying
+Confirm with a concise contract and **two structurally distinct directions (A & B)** — each with exact WCAG-verified hex colors (`>= 4.5:1`), font pairing, button treatment, mobile section order, and named inspiration sources from [DESIGN-SOURCES.md](DESIGN-SOURCES.md). Recommend one and allow mix-and-match (e.g., *"Palette from A + section order from B"*). Stop and wait for approval unless the user explicitly delegated defaults.
 
-Follow [PHOTO-WORKFLOW.md](PHOTO-WORKFLOW.md). Ask about the image subject and the licensed-photo or photorealistic generation route before building. After approval, the agent obtains or generates the image, optimizes and exports local PNG, documents provenance, integrates it, and verifies browser rendering. An SVG alone is not acceptance.
+## 2 · Source design intelligence without copying
 
-Read [DESIGN-SOURCES.md](DESIGN-SOURCES.md) and [DESIGN-PATTERNS.md](DESIGN-PATTERNS.md). Use the visitor action to choose a family, then propose the two different section sequences before choosing a preview layout. Use up to two references: write down a principle from each (hierarchy, spacing, form errors), then create original copy, layout, and styling. For every media file record source URL, creator, license/version, allowed use, attribution, edits, and retrieval date. If rights are unclear, don't use it. Choose local assets and size them; never hotlink by default. Section order should serve the offer, not a template quota.
+Follow [PHOTO-WORKFLOW.md](PHOTO-WORKFLOW.md). Ask about the image subject and the licensed-photo or photorealistic generation route before building. After approval, obtain or generate the image, optimize and export local PNG, document provenance, integrate it, and verify browser rendering. An SVG alone is not acceptance.
 
-## 3 · Build the smallest page that earns the click
+Read [DESIGN-RECIPES.md](DESIGN-RECIPES.md), [DESIGN-SOURCES.md](DESIGN-SOURCES.md), and [DESIGN-PATTERNS.md](DESIGN-PATTERNS.md) — or query them deterministically with `node design-brain.mjs list`, `node design-brain.mjs recommend`, and `node design-brain.mjs sources`.
+- Pick up to **two** inspiration sources (e.g., Land-book, Lapa Ninja, Godly, SaaS Landing Page, shadcn/ui, Cruip) and explicitly write down **one concrete principle** borrowed from each (hero rhythm, typographic contrast, Bento grid, dark contrast band) and **what was NOT copied**.
+- Record full provenance for every media file: `source URL | creator | license/version | allowed use | attribution | edits | date checked`. Download and size locally; never hotlink.
 
-Use semantic landmarks, one visible H1, specific benefit before features, a real example or verified proof when available, and one clear next action. Suggested mobile order: offer + primary CTA, one useful illustration/demo, how it works, relevant objections, repeated identical CTA only if useful. Omit any unsupported claim. Use layout rhythm and strong contrast, not effects as a substitute for visual hierarchy.
+## 3 · Build a high-craft, anti-slop page that earns the click
 
-**Button specification.** Use `<a href>` for navigation and `<button type>` for actions. Use one solid accent for the primary action; keep secondary controls visibly quieter. Default target at least 44×44 CSS px as a kit design budget; keep visible keyboard focus, hover feedback, and a clear disabled/busy state if there is async work. Keep the label descriptive, preserve focus after errors, and suppress duplicate submissions. Use logical CSS for RTL. Don't make clickable divs, empty # links, or fake confirmations.
+Apply the **12-Point Anti-Slop Design Law** and **Conversion Copywriting Formulas** (PAS / Before-After-Bridge / Objection Crushing) from [DESIGN-RECIPES.md](DESIGN-RECIPES.md), and run `node design-brain.mjs audit-copy <file>` to catch vague CTAs or empty AI hype before handoff.
+
+Use semantic landmarks, one visible H1, specific benefit before features, a real example or verified proof when available, and one clear next action. Suggested mobile order: offer + primary CTA above the fold, one dominant local visual/demo, structured how-it-works or Bento proof, objection-crushing Q&A, repeated identical CTA only if useful. Omit any unsupported claim. Use typographic scale, generous whitespace, and 60-30-10 color contrast — never decorative effects as a substitute for hierarchy.
+
+**Button specification.** Use `<a href>` for navigation and `<button type>` for actions. Use one solid high-contrast accent (`>= 4.5:1`) for the primary action; keep secondary controls visibly quieter. Target at least `44×44 CSS px`; keep visible `:focus-visible`, hover feedback, and a clear disabled/busy state for async work. Use logical CSS (`margin-inline`, `padding-inline`, `text-align: start`) for true RTL. Don't make clickable divs, empty `#` links, or fake confirmations.
 
 No analytics, cookies, remote form posts, or deployment unless independently approved. For mock forms, reject invalid input without sending, accept a valid synthetic submission exactly once, preserve input on failure, and never hit a real service.
 
