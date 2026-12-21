@@ -40,3 +40,5 @@ For new pages, the agent [asks about, produces and integrates a local PNG photo]
 ## Try the examples
 
 [Browse the interactive demos, copy the JSON briefs, and see the actual Chromium screenshots](demos/README.md). The examples are local previews, one English LTR and one Arabic RTL.
+
+[Public experiment log and reproducible previews](experiments/README.md): see the original failed output, the guarded versions, and the newest one-command trials.
