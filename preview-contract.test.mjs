@@ -31,3 +31,15 @@ test('English preview stays LTR and still works with one action',()=>{
  assert.match(renderPreview(en,copy),/<html lang="en" dir="ltr">/);
  assert.deepEqual(checkAction(renderPreview(en,copy),en),[]);
 });
+test('inactive template content cannot satisfy the local CTA',()=>{
+ const shell=rendered.replace('id="inspection"','id="other"');
+ const extras=['<template><section id="inspection">Hidden template content</section></template>','<template><template><p>inner template</p></template><section id="inspection">nested</section></template>'];
+ for(const extra of extras)assert.ok(checkAction(shell+extra,brief).some(e=>e.includes('exactly one existing element')));
+ assert.deepEqual(checkAction(rendered+extras[0],brief),[]);
+});
+test('hidden/inert local targets and ancestors do not satisfy the CTA',()=>{
+ for(const [from,to] of [['id="inspection"','id="inspection" hidden'],['id="inspection"','id="inspection" inert'],['<main>','<main hidden>'],['<main>','<main inert>'],['<main>','<main hidden="false">']]){
+   assert.ok(checkAction(rendered.replace(from,to),brief).some(e=>e.includes('hidden, inert')));
+ }
+ assert.deepEqual(checkAction(rendered.replace('<main>','<main data-note="inert hidden">'),brief),[]);
+});

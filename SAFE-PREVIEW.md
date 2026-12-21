@@ -18,7 +18,7 @@ node --test preview-contract.test.mjs
 
 ## Browser sign-off
 
-At 320/390 mobile widths and a desktop width, confirm the CTA is above the fold (or record when approved long copy prevents it) and at least 44 CSS pixels tall. Tab to it, check visible focus, press Enter, and verify that the target exists and actually receives focus or scrolls into view. A URL hash alone is insufficient. Decode the local image, inspect the crop and attribution, confirm direction and no horizontal overflow, and test keyboard navigation beyond the CTA. Separate actual observations from tests you could not run.
+At 320/390 mobile widths and a desktop width, confirm the CTA is above the fold (or record when approved long copy prevents it) and at least 44 CSS pixels tall. Tab to it, check visible focus, press Enter, and verify that the target exists and actually receives focus or scrolls into view. A URL hash alone is insufficient. The static check rejects a target in inactive template content or on/inside an element marked hidden or inert. It cannot detect CSS or JavaScript hiding a valid target; verify that in the browser. Decode the local image, inspect the crop and attribution, confirm direction and no horizontal overflow, and test keyboard navigation beyond the CTA. Separate actual observations from tests you could not run.
 
 ## بالعربي
 
