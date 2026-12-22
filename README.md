@@ -45,3 +45,10 @@ For new pages, the agent [asks about, produces and integrates a local PNG photo]
 [Browse the interactive demos, copy the JSON briefs, and see the actual Chromium screenshots](demos/README.md). The examples are local previews, one English LTR and one Arabic RTL.
 
 [Public experiment log and reproducible previews](experiments/README.md): see the original failed output, the guarded versions, and the newest one-command trials.
+
+## Related ZoZoPeak projects | مشاريع ZoZoPeak المرتبطة
+
+- [Agent Skills Lab — evidence and QA skills](https://github.com/yazanzozopeak/agent-skills-lab)
+- [Button Evolution — button and website design gallery](https://github.com/yazanzozopeak/button-evolution)
+- [Public project directory | دليل جميع المشاريع العامة](https://github.com/yazanzozopeak/zozopeak-tools-showcase/blob/main/PROJECTS.md)
+
